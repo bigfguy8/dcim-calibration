@@ -1,6 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Transient execution artifacts (keep the dirs tracked via .gitkeep)
+logs/*
+runs/*
+!logs/.gitkeep
+!runs/.gitkeep
+
+# Image captures (transient, not source)
+*.png
 *.jpg
 *.jpeg
-*.png
 *.webp
 *.heic
 *.mp4
@@ -9,27 +20,32 @@
 *.zip
 *.7z
 *.rar
+
+# Superseded analysis output directories
+analysis_results/
+analysis_results_opencv/
+
+# Editor/backup files
 *.bak
-*.pyc
-__pycache__/
-.gradle/
-build/
-local.properties
-.env
-*.jks
-*.keystore
-*.p12
-*.pfx
-*.pem
-*.key
-.dyad/
-# Added by agent-config-audit 2026-11-24
+*.orig
+*.swp
+
+# Generated analysis reports (transient metric output)
+analysis/reports/
+*.report.json
+*.status.md
+!configs/xml/LXX521_NIGHT.status.md
+
+# Generated calibration config artifacts (track canonical XML sources only)
+configs/xml/*_TEXTURE_FIRST.status.md
+configs/xml/*_TEXTURE_FIRST.report.json
+
+# Security — never commit credentials or keys
 .env
 .env.*
 !.env.example
-.claude/settings.local.json
-**/.claude/settings.local.json
 *.pem
 *.key
 id_rsa*
-
+.claude/settings.local.json
+**/.claude/settings.local.json
