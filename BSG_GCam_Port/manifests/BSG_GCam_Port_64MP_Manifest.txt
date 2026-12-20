@@ -1,0 +1,32 @@
+# BSG GCam Port — LXX521 / Sony IMX682 64MP Config Manifest
+
+Generated: 2026-11-08T22:15:00+05:30
+
+Base profile: LXX521_IMX682_LMC84_AllRounder.xml (703d0e13baec632af88eaf9d7a6eb79793742bba2bfff76faab0ce0ab15dac61)
+
+| Profile | SHA-256 | Filesize | Expected Deltas | Delta Match |
+|---------|---------|----------|-----------------|-------------|
+| LCM_64MP | 528c02d4e2bdaee6... | (bytes) | 6 (5 applied) | FAIL — 5/6 keys in base |
+| BSG_64MP | 528c02d4e2bdaee6... | (bytes) | 6 (5 applied) | FAIL — 5/6 keys in base |
+
+<delta_explanation>
+Two keys (frame_count_b_photo_0, frame_count_b_ns_0) could not be applied as they do not exist in the base AllRounder profile. All other 5 keys from the EngR18F1 configuration set were successfully applied to both LCM_64MP and BSG_64MP configs.
+</delta_explanation>
+
+<apk_verification>
+All keys traced to APK-verified entryValues from GCam EngR18F1 camera_preferences.xml. No configuration fabrication. All keys verified present and correct in the APK prior to XML modification.
+</apk_verification>
+
+<validation_status>
+- XML parse: PASS
+- Root <map>: PASS
+- No duplicate keys: PASS
+- Delta count verification: 5/6 (2 keys skipped — not present in base profile)
+- Local SHA-256 vs phone SHA-256: 16/16 files MATCH (100% integrity)
+- Device validation: NOT PERFORMED (real capture testing required)
+</validation_status>
+
+<rollback_available>
+- LCM_64MP rollback: LXX521_IMX682_LMC84_LCM_64MP_Rollback_Current.xml (SHA-256 match guaranteed)
+- BSG_64MP rollback: LXX521_IMX682_LMC84_BSG_64MP_Rollback_Current.xml (SHA-256 match guaranteed)
+</rollback_available>

@@ -1,0 +1,1764 @@
+--------- beginning of events
+[ 11-08 10:49:01.782  7622: 7622 I/wm_on_create_called ]
+[25344954,com.android.camera.CameraLauncher,performCreate,103]
+
+[ 11-08 10:49:01.788  7622: 7622 I/wm_on_start_called ]
+[25344954,com.android.camera.CameraLauncher,handleStartActivity,5]
+
+[ 11-08 10:49:01.791  7622: 7622 I/wm_on_resume_called ]
+[25344954,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:49:01.823  7622: 7622 I/wm_on_top_resumed_gained_called ]
+[25344954,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:49:01.918  7622: 7622 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:49:01.956  7622: 7622 I/wm_on_top_resumed_lost_called ]
+[25344954,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:49:01.958  7622: 7622 I/wm_on_paused_called ]
+[25344954,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 10:49:01.972  7622: 7622 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:49:01.981  7622: 7688 I/jank_cuj_events_cancel_request ]
+[81,1794115141981458000,345392627943,345392628251]
+
+[ 11-08 10:49:01.981  7622: 7688 I/jank_cuj_events_end_request ]
+[81,1794115141981505000,345392674404,345392674481]
+
+[ 11-08 10:49:02.077  7622: 7622 I/wm_on_activity_result_called ]
+[25344954,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:49:02.077  7622: 7622 I/wm_on_resume_called ]
+[25344954,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:49:02.077  7622: 7622 I/wm_on_top_resumed_gained_called ]
+[25344954,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:49:02.603  7622: 7688 I/jank_cuj_events_end_request ]
+[81,1794115142603559000,346014728943,346014728943]
+
+[ 11-08 10:49:52.105  8057: 8057 I/wm_on_create_called ]
+[252565185,com.android.camera.CameraLauncher,performCreate,64]
+
+[ 11-08 10:49:52.106  8057: 8057 I/wm_on_start_called ]
+[252565185,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 10:49:52.107  8057: 8057 I/wm_on_resume_called ]
+[252565185,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:49:52.120  8057: 8057 I/wm_on_top_resumed_gained_called ]
+[252565185,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:49:52.210  8057: 8057 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:49:52.251  8057: 8057 I/wm_on_top_resumed_lost_called ]
+[252565185,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:49:52.253  8057: 8057 I/wm_on_paused_called ]
+[252565185,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 10:49:52.269  8057: 8057 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:49:52.271  8057: 8111 I/jank_cuj_events_cancel_request ]
+[81,1794115192271751000,395682921484,395682921561]
+
+[ 11-08 10:49:52.271  8057: 8111 I/jank_cuj_events_end_request ]
+[81,1794115192271793000,395682962177,395682962407]
+
+[ 11-08 10:49:52.355  8057: 8057 I/wm_on_activity_result_called ]
+[252565185,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:49:52.355  8057: 8057 I/wm_on_resume_called ]
+[252565185,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 10:49:52.356  8057: 8057 I/wm_on_top_resumed_gained_called ]
+[252565185,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:49:52.877  8057: 8111 I/jank_cuj_events_end_request ]
+[81,1794115192876948000,396288118484,396288118715]
+
+[ 11-08 10:49:53.190  8057: 8057 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:49:56.738  8057: 8111 I/jank_cuj_events_begin_request ]
+[81,1794115196738499000,400149668869,400149668946,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 10:49:57.098  8057: 8111 I/jank_cuj_events_end_request ]
+[81,1794115197097922000,400509092254,400509092331]
+
+[ 11-08 10:51:27.854  8535: 8535 I/wm_on_create_called ]
+[187071729,com.android.camera.CameraLauncher,performCreate,65]
+
+[ 11-08 10:51:27.855  8535: 8535 I/wm_on_start_called ]
+[187071729,com.android.camera.CameraLauncher,handleStartActivity,0]
+
+[ 11-08 10:51:27.856  8535: 8535 I/wm_on_resume_called ]
+[187071729,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 10:51:27.871  8535: 8535 I/wm_on_top_resumed_gained_called ]
+[187071729,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:51:27.977  8535: 8535 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:51:28.020  8535: 8535 I/wm_on_top_resumed_lost_called ]
+[187071729,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:51:28.021  8535: 8535 I/wm_on_paused_called ]
+[187071729,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 10:51:28.040  8535: 8535 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:51:28.043  8535: 8587 I/jank_cuj_events_cancel_request ]
+[81,1794115288043544000,491454714106,491454714413]
+
+[ 11-08 10:51:28.043  8535: 8587 I/jank_cuj_events_end_request ]
+[81,1794115288043584000,491454753875,491454754106]
+
+[ 11-08 10:51:28.155  8535: 8535 I/wm_on_activity_result_called ]
+[187071729,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:51:28.155  8535: 8535 I/wm_on_resume_called ]
+[187071729,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:51:28.155  8535: 8535 I/wm_on_top_resumed_gained_called ]
+[187071729,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:51:28.645  8535: 8587 I/jank_cuj_events_end_request ]
+[81,1794115288645140000,492056310413,492056310490]
+
+[ 11-08 10:51:41.600  8900: 8900 I/wm_on_create_called ]
+[120633701,com.android.camera.CameraLauncher,performCreate,62]
+
+[ 11-08 10:51:41.601  8900: 8900 I/wm_on_start_called ]
+[120633701,com.android.camera.CameraLauncher,handleStartActivity,0]
+
+[ 11-08 10:51:41.602  8900: 8900 I/wm_on_resume_called ]
+[120633701,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 10:51:41.616  8900: 8900 I/wm_on_top_resumed_gained_called ]
+[120633701,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:51:41.749  8900: 8900 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:51:41.788  8900: 8900 I/wm_on_top_resumed_lost_called ]
+[120633701,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:51:41.789  8900: 8900 I/wm_on_paused_called ]
+[120633701,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 10:51:41.803  8900: 8900 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:51:41.813  8900: 8954 I/jank_cuj_events_cancel_request ]
+[81,1794115301813883000,505225052645,505225052952]
+
+[ 11-08 10:51:41.814  8900: 8954 I/jank_cuj_events_end_request ]
+[81,1794115301813937000,505225106183,505225106414]
+
+[ 11-08 10:51:41.888  8900: 8900 I/wm_on_activity_result_called ]
+[120633701,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:51:41.888  8900: 8900 I/wm_on_resume_called ]
+[120633701,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 10:51:41.889  8900: 8900 I/wm_on_top_resumed_gained_called ]
+[120633701,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:51:42.402  8900: 8954 I/jank_cuj_events_end_request ]
+[81,1794115302402573000,505813743029,505813743029]
+
+[ 11-08 10:53:22.079  9472: 9472 I/wm_on_create_called ]
+[130359184,com.android.camera.CameraLauncher,performCreate,81]
+
+[ 11-08 10:53:22.081  9472: 9472 I/wm_on_start_called ]
+[130359184,com.android.camera.CameraLauncher,handleStartActivity,2]
+
+[ 11-08 10:53:22.084  9472: 9472 I/wm_on_resume_called ]
+[130359184,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:53:22.114  9472: 9472 I/wm_on_top_resumed_gained_called ]
+[130359184,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:53:22.217  9472: 9472 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:53:22.260  9472: 9472 I/wm_on_top_resumed_lost_called ]
+[130359184,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:53:22.261  9472: 9472 I/wm_on_paused_called ]
+[130359184,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 10:53:22.276  9472: 9472 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:53:22.285  9472: 9527 I/jank_cuj_events_cancel_request ]
+[81,1794115402285562000,605696732035,605696732266]
+
+[ 11-08 10:53:22.285  9472: 9527 I/jank_cuj_events_end_request ]
+[81,1794115402285609000,605696778728,605696778805]
+
+[ 11-08 10:53:22.391  9472: 9472 I/wm_on_activity_result_called ]
+[130359184,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:53:22.391  9472: 9472 I/wm_on_resume_called ]
+[130359184,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:53:22.391  9472: 9472 I/wm_on_top_resumed_gained_called ]
+[130359184,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:53:22.989  9472: 9527 I/jank_cuj_events_end_request ]
+[81,1794115402988894000,606400064266,606400064343]
+
+[ 11-08 10:53:23.194  9472: 9472 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:55:20.901  9472: 9472 I/wm_on_top_resumed_lost_called ]
+[130359184,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:55:20.904  9472: 9472 I/wm_on_paused_called ]
+[130359184,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 10:55:21.705  9472: 9472 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 10:55:22.391  9472: 9472 I/wm_on_stop_called ]
+[130359184,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,38]
+
+[ 11-08 10:59:12.954 11409:11409 I/wm_on_create_called ]
+[94830858,com.android.camera.CameraLauncher,performCreate,69]
+
+[ 11-08 10:59:12.956 11409:11409 I/wm_on_start_called ]
+[94830858,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 10:59:12.957 11409:11409 I/wm_on_resume_called ]
+[94830858,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:59:12.983 11409:11409 I/wm_on_top_resumed_gained_called ]
+[94830858,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:59:13.120 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:59:13.162 11409:11409 I/wm_on_top_resumed_lost_called ]
+[94830858,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:59:13.164 11409:11409 I/wm_on_paused_called ]
+[94830858,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 10:59:13.182 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:59:13.191 11409:11463 I/jank_cuj_events_cancel_request ]
+[81,1794115753191587000,956602756902,956602756979]
+
+[ 11-08 10:59:13.191 11409:11463 I/jank_cuj_events_end_request ]
+[81,1794115753191674000,956602843364,956602843364]
+
+[ 11-08 10:59:13.275 11409:11409 I/wm_on_activity_result_called ]
+[94830858,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 10:59:13.275 11409:11409 I/wm_on_resume_called ]
+[94830858,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 10:59:13.276 11409:11409 I/wm_on_top_resumed_gained_called ]
+[94830858,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:59:13.645 11409:11463 I/jank_cuj_events_end_request ]
+[81,1794115753644920000,957056090133,957056090210]
+
+[ 11-08 10:59:21.689 11409:11409 I/wm_on_top_resumed_lost_called ]
+[94830858,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 10:59:21.692 11409:11409 I/wm_on_paused_called ]
+[94830858,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 10:59:22.327 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 10:59:22.830 11409:11409 I/wm_on_stop_called ]
+[94830858,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,45]
+
+[ 11-08 10:59:47.984 11409:11409 I/wm_on_restart_called ]
+[94830858,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 10:59:47.992 11409:11409 I/wm_on_start_called ]
+[94830858,com.android.camera.CameraLauncher,handleStartActivity,4]
+
+[ 11-08 10:59:48.000 11409:11409 I/wm_on_resume_called ]
+[94830858,com.android.camera.CameraLauncher,RESUME_ACTIVITY,7]
+
+[ 11-08 10:59:48.000 11409:11409 I/wm_on_top_resumed_gained_called ]
+[94830858,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:59:48.045 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Start draw after previous draw not visible]
+
+[ 11-08 10:59:48.070 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 10:59:48.197 11409:11409 I/wm_on_top_resumed_lost_called ]
+[94830858,com.android.camera.CameraLauncher,pausing]
+
+[ 11-08 10:59:48.206 11409:11409 I/wm_on_paused_called ]
+[94830858,com.android.camera.CameraLauncher,performPause,9]
+
+[ 11-08 10:59:48.221 11409:11409 I/wm_on_resume_called ]
+[94830858,com.android.camera.CameraLauncher,LIFECYCLER_RESUME_ACTIVITY,2]
+
+[ 11-08 10:59:48.221 11409:11409 I/wm_on_top_resumed_gained_called ]
+[94830858,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 10:59:52.631 11409:11463 I/jank_cuj_events_begin_request ]
+[81,1794115792631274000,996042447982,996042448597,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 10:59:52.985 11409:11463 I/jank_cuj_events_end_request ]
+[81,1794115792985348000,996396520982,996396521828]
+
+[ 11-08 11:03:30.560 11409:11409 I/wm_on_top_resumed_lost_called ]
+[94830858,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:03:30.695 11409:11409 I/view_enqueue_input_event ]
+[Motion - Cancel,com.android.MGC_8_9_097/com.android.camera.CameraLauncher]
+
+[ 11-08 11:03:31.411 11409:11409 I/wm_on_paused_called ]
+[94830858,com.android.camera.CameraLauncher,performPause,3]
+
+[ 11-08 11:03:31.470 11409:11409 I/wm_on_stop_called ]
+[94830858,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,19]
+
+[ 11-08 11:03:31.496 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:03:43.669 11409:11409 I/wm_on_restart_called ]
+[94830858,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:03:43.679 11409:11409 I/wm_on_start_called ]
+[94830858,com.android.camera.CameraLauncher,handleStartActivity,9]
+
+[ 11-08 11:03:43.707 11409:11409 I/wm_on_resume_called ]
+[94830858,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:03:43.708 11409:11409 I/wm_on_top_resumed_gained_called ]
+[94830858,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:03:43.729 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Start draw after previous draw not visible]
+
+[ 11-08 11:03:43.777 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:03:44.080 11409:11463 I/jank_cuj_events_end_request ]
+[81,1794116024080252000,1227491421611,1227491421842]
+
+[ 11-08 11:03:48.321 11409:11463 I/jank_cuj_events_begin_request ]
+[81,1794116028321192000,1231732363688,1231732364073,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:03:48.681 11409:11463 I/jank_cuj_events_end_request ]
+[81,1794116028680584000,1232091760073,1232091761611]
+
+[ 11-08 11:03:57.447 11409:11409 I/wm_on_top_resumed_lost_called ]
+[94830858,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:03:57.502 11409:11409 I/view_enqueue_input_event ]
+[Motion - Cancel,com.android.MGC_8_9_097/com.android.camera.CameraLauncher]
+
+[ 11-08 11:03:58.192 11409:11409 I/wm_on_paused_called ]
+[94830858,com.android.camera.CameraLauncher,performPause,4]
+
+[ 11-08 11:03:58.248 11409:11409 I/wm_on_stop_called ]
+[94830858,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,12]
+
+[ 11-08 11:03:58.301 11409:11409 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:10:15.795 14590:14590 I/wm_on_create_called ]
+[62629098,com.android.camera.CameraLauncher,performCreate,62]
+
+[ 11-08 11:10:15.797 14590:14590 I/wm_on_start_called ]
+[62629098,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:10:15.798 14590:14590 I/wm_on_resume_called ]
+[62629098,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:10:15.811 14590:14590 I/wm_on_top_resumed_gained_called ]
+[62629098,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:10:15.902 14590:14590 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:10:15.950 14590:14590 I/wm_on_top_resumed_lost_called ]
+[62629098,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:10:15.951 14590:14590 I/wm_on_paused_called ]
+[62629098,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:10:15.968 14590:14590 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:10:15.971 14590:14643 I/jank_cuj_events_cancel_request ]
+[81,1794116415971305000,1619382474788,1619382474865]
+
+[ 11-08 11:10:15.971 14590:14643 I/jank_cuj_events_end_request ]
+[81,1794116415971346000,1619382515480,1619382515711]
+
+[ 11-08 11:10:16.083 14590:14590 I/wm_on_activity_result_called ]
+[62629098,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:10:16.083 14590:14590 I/wm_on_resume_called ]
+[62629098,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:10:16.084 14590:14590 I/wm_on_top_resumed_gained_called ]
+[62629098,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:10:16.440 14590:14643 I/jank_cuj_events_end_request ]
+[81,1794116416440136000,1619851305942,1619851305942]
+
+[ 11-08 11:10:20.518 14590:14643 I/jank_cuj_events_begin_request ]
+[81,1794116420517843000,1623929013327,1623929013327,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:10:20.878 14590:14643 I/jank_cuj_events_end_request ]
+[81,1794116420877953000,1624289123096,1624289123173]
+
+[ 11-08 11:16:53.693 15262:15262 I/wm_on_create_called ]
+[218418812,com.android.camera.CameraLauncher,performCreate,68]
+
+[ 11-08 11:16:53.694 15262:15262 I/wm_on_start_called ]
+[218418812,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:16:53.695 15262:15262 I/wm_on_resume_called ]
+[218418812,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:16:53.710 15262:15262 I/wm_on_top_resumed_gained_called ]
+[218418812,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:16:53.801 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:16:53.840 15262:15262 I/wm_on_top_resumed_lost_called ]
+[218418812,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:16:53.842 15262:15262 I/wm_on_paused_called ]
+[218418812,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:16:53.857 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:16:53.862 15262:15314 I/jank_cuj_events_cancel_request ]
+[81,1794116813862021000,2017273191196,2017273191427]
+
+[ 11-08 11:16:53.862 15262:15314 I/jank_cuj_events_end_request ]
+[81,1794116813862063000,2017273232966,2017273233043]
+
+[ 11-08 11:16:53.961 15262:15262 I/wm_on_activity_result_called ]
+[218418812,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:16:53.961 15262:15262 I/wm_on_resume_called ]
+[218418812,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:16:53.961 15262:15262 I/wm_on_top_resumed_gained_called ]
+[218418812,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:16:54.510 15262:15314 I/jank_cuj_events_end_request ]
+[81,1794116814510832000,2017922001966,2017922002196]
+
+[ 11-08 11:16:58.378 15262:15314 I/jank_cuj_events_begin_request ]
+[81,1794116818377950000,2021789120735,2021789121043,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:16:58.733 15262:15314 I/jank_cuj_events_end_request ]
+[81,1794116818733136000,2022144305966,2022144306197]
+
+[ 11-08 11:25:51.474 15262:15262 I/wm_on_top_resumed_lost_called ]
+[218418812,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:25:51.476 15262:15262 I/wm_on_paused_called ]
+[218418812,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:25:51.507 15262:15262 I/wm_on_create_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performCreate,16]
+
+[ 11-08 11:25:51.933 15262:15262 I/wm_on_start_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,1]
+
+[ 11-08 11:25:51.934 15262:15262 I/wm_on_resume_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,1]
+
+[ 11-08 11:25:51.970 15262:15262 I/wm_on_top_resumed_gained_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:25:52.058 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:25:52.606 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:25:52.616 15262:15262 I/wm_on_stop_called ]
+[218418812,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,8]
+
+[ 11-08 11:26:13.139 15262:15262 I/wm_on_top_resumed_lost_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:26:13.139 15262:15262 I/wm_on_paused_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,0]
+
+[ 11-08 11:26:13.160 15262:15262 I/wm_on_create_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performCreate,4]
+
+[ 11-08 11:26:13.390 15262:15262 I/wm_on_start_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,0]
+
+[ 11-08 11:26:13.391 15262:15262 I/wm_on_resume_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:26:13.402 15262:15262 I/wm_on_top_resumed_gained_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:26:13.447 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:26:13.964 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:26:13.968 15262:15262 I/wm_on_stop_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,STOP_ACTIVITY_ITEM,3]
+
+[ 11-08 11:27:24.644 15262:15262 I/wm_on_top_resumed_lost_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:24.645 15262:15262 I/wm_on_paused_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,0]
+
+[ 11-08 11:27:24.657 15262:15262 I/wm_on_create_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performCreate,5]
+
+[ 11-08 11:27:24.885 15262:15262 I/wm_on_start_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,0]
+
+[ 11-08 11:27:24.886 15262:15262 I/wm_on_resume_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:27:24.896 15262:15262 I/wm_on_top_resumed_gained_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:24.962 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:27:25.486 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:27:25.490 15262:15262 I/wm_on_stop_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,STOP_ACTIVITY_ITEM,2]
+
+[ 11-08 11:27:26.837 15262:15262 I/wm_on_top_resumed_lost_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:26.840 15262:15262 I/wm_on_paused_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,1]
+
+[ 11-08 11:27:26.855 15262:15262 I/wm_on_restart_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performRestart,0]
+
+[ 11-08 11:27:26.856 15262:15262 I/wm_on_start_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,0]
+
+[ 11-08 11:27:26.856 15262:15262 I/wm_on_resume_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:27:26.860 15262:15262 I/wm_on_top_resumed_gained_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topWhenResuming]
+
+[ 11-08 11:27:26.886 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Start draw after previous draw not visible]
+
+[ 11-08 11:27:26.890 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:27:27.394 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:27:27.395 15262:15262 I/wm_on_stop_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,LIFECYCLER_STOP_ACTIVITY,1]
+
+[ 11-08 11:27:27.400 15262:15262 I/wm_on_destroy_called ]
+[143610957,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performDestroy,1]
+
+[ 11-08 11:27:28.128 15262:15262 I/wm_on_top_resumed_lost_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:28.129 15262:15262 I/wm_on_paused_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,0]
+
+[ 11-08 11:27:28.141 15262:15262 I/wm_on_create_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performCreate,5]
+
+[ 11-08 11:27:28.370 15262:15262 I/wm_on_start_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,1]
+
+[ 11-08 11:27:28.371 15262:15262 I/wm_on_resume_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:27:28.380 15262:15262 I/wm_on_top_resumed_gained_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:28.418 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:27:28.933 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:27:28.935 15262:15262 I/wm_on_stop_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,STOP_ACTIVITY_ITEM,1]
+
+[ 11-08 11:27:29.520 15262:15262 I/wm_on_top_resumed_lost_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:29.521 15262:15262 I/wm_on_paused_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,0]
+
+[ 11-08 11:27:29.531 15262:15262 I/wm_on_restart_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performRestart,0]
+
+[ 11-08 11:27:29.532 15262:15262 I/wm_on_start_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,1]
+
+[ 11-08 11:27:29.532 15262:15262 I/wm_on_resume_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:27:29.536 15262:15262 I/wm_on_top_resumed_gained_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topWhenResuming]
+
+[ 11-08 11:27:29.560 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Start draw after previous draw not visible]
+
+[ 11-08 11:27:29.564 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:27:30.067 15262:15262 I/wm_on_stop_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,LIFECYCLER_STOP_ACTIVITY,0]
+
+[ 11-08 11:27:30.069 15262:15262 I/wm_on_destroy_called ]
+[69486982,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performDestroy,1]
+
+[ 11-08 11:27:30.707 15262:15262 I/wm_on_top_resumed_lost_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:30.707 15262:15262 I/wm_on_paused_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,0]
+
+[ 11-08 11:27:30.719 15262:15262 I/wm_on_create_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performCreate,4]
+
+[ 11-08 11:27:30.947 15262:15262 I/wm_on_start_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,handleStartActivity,1]
+
+[ 11-08 11:27:30.947 15262:15262 I/wm_on_resume_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:27:30.956 15262:15262 I/wm_on_top_resumed_gained_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:30.995 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:27:31.509 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:27:31.511 15262:15262 I/wm_on_stop_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,STOP_ACTIVITY_ITEM,1]
+
+[ 11-08 11:27:37.844 15262:15262 I/view_enqueue_input_event ]
+[Motion - Cancel,com.android.MGC_8_9_097/com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity]
+
+[ 11-08 11:27:37.853 15262:15262 I/wm_on_top_resumed_lost_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:27:38.520 15262:15262 I/wm_on_paused_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performPause,2]
+
+[ 11-08 11:27:38.548 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraSettingsActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:27:38.560 15262:15262 I/wm_on_stop_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,STOP_ACTIVITY_ITEM,1]
+
+[ 11-08 11:29:13.884 15262:15262 I/wm_on_destroy_called ]
+[133541720,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performDestroy,13]
+
+[ 11-08 11:29:13.894 15262:15262 I/wm_on_destroy_called ]
+[41656672,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performDestroy,1]
+
+[ 11-08 11:29:13.900 15262:15262 I/wm_on_destroy_called ]
+[30637974,com.google.android.apps.camera.legacy.app.settings.CameraSettingsActivity,performDestroy,1]
+
+[ 11-08 11:29:13.903 15262:15262 I/wm_on_restart_called ]
+[218418812,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:29:13.923 15262:15262 I/wm_on_start_called ]
+[218418812,com.android.camera.CameraLauncher,handleStartActivity,20]
+
+[ 11-08 11:29:13.995 15262:15262 I/wm_on_resume_called ]
+[218418812,com.android.camera.CameraLauncher,RESUME_ACTIVITY,2]
+
+[ 11-08 11:29:13.995 15262:15262 I/wm_on_top_resumed_gained_called ]
+[218418812,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:29:14.047 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Start draw after previous draw not visible]
+
+[ 11-08 11:29:14.087 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:29:14.183 15262:15262 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:29:14.527 15262:15314 I/jank_cuj_events_end_request ]
+[81,1794117554527186000,2757938356087,2757938356087]
+
+[ 11-08 11:29:18.534 15262:15314 I/jank_cuj_events_begin_request ]
+[81,1794117558533876000,2761945048779,2761945049395,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:29:18.888 15262:15314 I/jank_cuj_events_end_request ]
+[81,1794117558888249000,2762299423856,2762299424395]
+
+[ 11-08 11:30:34.244 17616:17616 I/wm_on_create_called ]
+[10911256,com.android.camera.CameraLauncher,performCreate,80]
+
+[ 11-08 11:30:34.246 17616:17616 I/wm_on_start_called ]
+[10911256,com.android.camera.CameraLauncher,handleStartActivity,2]
+
+[ 11-08 11:30:34.249 17616:17616 I/wm_on_resume_called ]
+[10911256,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:30:34.269 17616:17616 I/wm_on_top_resumed_gained_called ]
+[10911256,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:30:34.368 17616:17616 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:30:34.412 17616:17616 I/wm_on_top_resumed_lost_called ]
+[10911256,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:30:34.414 17616:17616 I/wm_on_paused_called ]
+[10911256,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:30:34.429 17616:17616 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:30:34.442 17616:17670 I/jank_cuj_events_cancel_request ]
+[81,1794117634442039000,2837853209092,2837853209399]
+
+[ 11-08 11:30:34.442 17616:17670 I/jank_cuj_events_end_request ]
+[81,1794117634442095000,2837853264476,2837853264707]
+
+[ 11-08 11:30:34.570 17616:17616 I/wm_on_activity_result_called ]
+[10911256,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:30:34.570 17616:17616 I/wm_on_resume_called ]
+[10911256,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:30:34.571 17616:17616 I/wm_on_top_resumed_gained_called ]
+[10911256,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:30:35.095 17616:17670 I/jank_cuj_events_end_request ]
+[81,1794117635095864000,2838507033938,2838507034015]
+
+[ 11-08 11:30:39.009 17616:17670 I/jank_cuj_events_begin_request ]
+[81,1794117639009269000,2842420439476,2842420439553,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:30:39.369 17616:17670 I/jank_cuj_events_end_request ]
+[81,1794117639369067000,2842780236784,2842780236784]
+
+[ 11-08 11:36:48.295 18673:18673 I/wm_on_create_called ]
+[37271344,com.android.camera.CameraLauncher,performCreate,68]
+
+[ 11-08 11:36:48.297 18673:18673 I/wm_on_start_called ]
+[37271344,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:36:48.299 18673:18673 I/wm_on_resume_called ]
+[37271344,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:36:48.325 18673:18673 I/wm_on_top_resumed_gained_called ]
+[37271344,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:36:48.435 18673:18673 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:36:48.475 18673:18673 I/wm_on_top_resumed_lost_called ]
+[37271344,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:36:48.476 18673:18673 I/wm_on_paused_called ]
+[37271344,com.android.camera.CameraLauncher,performPause,0]
+
+[ 11-08 11:36:48.491 18673:18673 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:36:48.502 18673:18726 I/jank_cuj_events_cancel_request ]
+[81,1794118008502112000,3211913281652,3211913281652]
+
+[ 11-08 11:36:48.502 18673:18726 I/jank_cuj_events_end_request ]
+[81,1794118008502163000,3211913332191,3211913332422]
+
+[ 11-08 11:36:48.604 18673:18673 I/wm_on_activity_result_called ]
+[37271344,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:36:48.604 18673:18673 I/wm_on_resume_called ]
+[37271344,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:36:48.605 18673:18673 I/wm_on_top_resumed_gained_called ]
+[37271344,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:36:49.174 18673:18726 I/jank_cuj_events_end_request ]
+[81,1794118009174603000,3212585773345,3212585773345]
+
+[ 11-08 11:38:42.075 18673:18673 I/wm_on_top_resumed_lost_called ]
+[37271344,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:38:42.078 18673:18673 I/wm_on_paused_called ]
+[37271344,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:38:42.729 18673:18673 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:38:42.771 18673:18673 I/wm_on_stop_called ]
+[37271344,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,22]
+
+[ 11-08 11:39:15.060 18673:18673 I/wm_on_restart_called ]
+[37271344,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:39:15.070 18673:18673 I/wm_on_start_called ]
+[37271344,com.android.camera.CameraLauncher,handleStartActivity,9]
+
+[ 11-08 11:39:15.076 18673:18673 I/wm_on_resume_called ]
+[37271344,com.android.camera.CameraLauncher,RESUME_ACTIVITY,5]
+
+[ 11-08 11:39:15.076 18673:18673 I/wm_on_top_resumed_gained_called ]
+[37271344,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:39:15.114 18673:18673 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Start draw after previous draw not visible]
+
+[ 11-08 11:39:15.123 18673:18673 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:39:15.499 18673:18726 I/jank_cuj_events_end_request ]
+[81,1794118155499521000,3358910691199,3358910691199]
+
+[ 11-08 11:39:19.386 18673:18726 I/jank_cuj_events_begin_request ]
+[81,1794118159386768000,3362797941123,3362797941738,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:39:19.739 18673:18726 I/jank_cuj_events_end_request ]
+[81,1794118159739461000,3363150632123,3363150632507]
+
+[ 11-08 11:40:09.093 19530:19530 I/wm_on_create_called ]
+[137005487,com.android.camera.CameraLauncher,performCreate,73]
+
+[ 11-08 11:40:09.096 19530:19530 I/wm_on_start_called ]
+[137005487,com.android.camera.CameraLauncher,handleStartActivity,2]
+
+[ 11-08 11:40:09.101 19530:19530 I/wm_on_resume_called ]
+[137005487,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:40:09.133 19530:19530 I/wm_on_top_resumed_gained_called ]
+[137005487,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:40:09.260 19530:19530 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:40:09.302 19530:19530 I/wm_on_top_resumed_lost_called ]
+[137005487,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:40:09.304 19530:19530 I/wm_on_paused_called ]
+[137005487,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:40:09.321 19530:19530 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:40:09.324 19530:19582 I/jank_cuj_events_cancel_request ]
+[81,1794118209324737000,3412735906895,3412735906972]
+
+[ 11-08 11:40:09.324 19530:19582 I/jank_cuj_events_end_request ]
+[81,1794118209324781000,3412735950357,3412735950587]
+
+[ 11-08 11:40:09.423 19530:19530 I/wm_on_activity_result_called ]
+[137005487,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:40:09.423 19530:19530 I/wm_on_resume_called ]
+[137005487,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:40:09.423 19530:19530 I/wm_on_top_resumed_gained_called ]
+[137005487,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:40:10.006 19530:19582 I/jank_cuj_events_end_request ]
+[81,1794118210006236000,3413417406972,3413417407203]
+
+[ 11-08 11:44:46.933 19530:19530 I/wm_on_top_resumed_lost_called ]
+[137005487,com.android.camera.CameraLauncher,pausing]
+
+[ 11-08 11:44:46.940 19530:19530 I/wm_on_paused_called ]
+[137005487,com.android.camera.CameraLauncher,performPause,7]
+
+[ 11-08 11:44:46.964 19530:19530 I/wm_on_resume_called ]
+[137005487,com.android.camera.CameraLauncher,LIFECYCLER_RESUME_ACTIVITY,2]
+
+[ 11-08 11:44:46.964 19530:19530 I/wm_on_top_resumed_gained_called ]
+[137005487,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:45:15.074 20667:20667 I/wm_on_create_called ]
+[214480613,com.android.camera.CameraLauncher,performCreate,73]
+
+[ 11-08 11:45:15.075 20667:20667 I/wm_on_start_called ]
+[214480613,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:45:15.078 20667:20667 I/wm_on_resume_called ]
+[214480613,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:45:15.101 20667:20667 I/wm_on_top_resumed_gained_called ]
+[214480613,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:45:15.200 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:45:15.239 20667:20667 I/wm_on_top_resumed_lost_called ]
+[214480613,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:45:15.240 20667:20667 I/wm_on_paused_called ]
+[214480613,com.android.camera.CameraLauncher,performPause,0]
+
+[ 11-08 11:45:15.260 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:45:15.279 20667:20731 I/jank_cuj_events_cancel_request ]
+[81,1794118515279217000,3718690386606,3718690386682]
+
+[ 11-08 11:45:15.279 20667:20731 I/jank_cuj_events_end_request ]
+[81,1794118515279287000,3718690457759,3718690457759]
+
+[ 11-08 11:45:15.364 20667:20667 I/wm_on_activity_result_called ]
+[214480613,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:45:15.365 20667:20667 I/wm_on_resume_called ]
+[214480613,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:45:15.365 20667:20667 I/wm_on_top_resumed_gained_called ]
+[214480613,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:45:15.988 20667:20731 I/jank_cuj_events_end_request ]
+[81,1794118515988739000,3719399909683,3719399909683]
+
+[ 11-08 11:45:19.857 20667:20731 I/jank_cuj_events_begin_request ]
+[81,1794118519857837000,3723269006606,3723269006683,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:45:20.212 20667:20731 I/jank_cuj_events_end_request ]
+[81,1794118520212165000,3723623335529,3723623335529]
+
+[ 11-08 11:45:33.524 20667:20667 I/wm_on_top_resumed_lost_called ]
+[214480613,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:45:33.526 20667:20667 I/wm_on_paused_called ]
+[214480613,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:45:34.161 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:45:34.200 20667:20667 I/wm_on_stop_called ]
+[214480613,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,31]
+
+[ 11-08 11:45:49.000 20667:20667 I/wm_on_restart_called ]
+[214480613,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:45:49.028 20667:20667 I/wm_on_start_called ]
+[214480613,com.android.camera.CameraLauncher,handleStartActivity,28]
+
+[ 11-08 11:45:49.059 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:45:49.073 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:45:49.081 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:45:49.514 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:45:49.539 20667:20667 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:45:49.592 20667:20667 I/wm_on_activity_result_called ]
+[214480613,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:45:49.595 20667:20667 I/wm_on_resume_called ]
+[214480613,com.android.camera.CameraLauncher,RESUME_ACTIVITY,3]
+
+[ 11-08 11:45:49.596 20667:20667 I/wm_on_top_resumed_gained_called ]
+[214480613,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:45:53.435 20667:20731 I/jank_cuj_events_begin_request ]
+[81,1794118553431995000,3756843168146,3756843168762,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:45:53.791 20667:20731 I/jank_cuj_events_end_request ]
+[81,1794118553790841000,3757202013069,3757202013454]
+
+[ 11-08 11:56:04.086 25949:25949 I/wm_on_create_called ]
+[128070421,com.android.camera.CameraLauncher,performCreate,78]
+
+[ 11-08 11:56:04.088 25949:25949 I/wm_on_start_called ]
+[128070421,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:56:04.089 25949:25949 I/wm_on_resume_called ]
+[128070421,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:56:04.107 25949:25949 I/wm_on_top_resumed_gained_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:04.203 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:04.251 25949:25949 I/wm_on_top_resumed_lost_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:04.252 25949:25949 I/wm_on_paused_called ]
+[128070421,com.android.camera.CameraLauncher,performPause,0]
+
+[ 11-08 11:56:04.273 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:04.285 25949:26026 I/jank_cuj_events_cancel_request ]
+[81,1794119164285132000,4367696302029,4367696302029]
+
+[ 11-08 11:56:04.285 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119164285186000,4367696355567,4367696355644]
+
+[ 11-08 11:56:04.408 25949:25949 I/wm_on_activity_result_called ]
+[128070421,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:56:04.409 25949:25949 I/wm_on_resume_called ]
+[128070421,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 11:56:04.409 25949:25949 I/wm_on_top_resumed_gained_called ]
+[128070421,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:56:04.782 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119164782033000,4368193203029,4368193203029]
+
+[ 11-08 11:56:08.854 25949:26026 I/jank_cuj_events_begin_request ]
+[81,1794119168854278000,4372265448260,4372265448491,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:56:09.212 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119169212301000,4372623471260,4372623471337]
+
+[ 11-08 11:56:13.384 25949:25949 I/wm_on_top_resumed_lost_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:13.387 25949:25949 I/wm_on_paused_called ]
+[128070421,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:56:13.834 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:56:13.871 25949:25949 I/wm_on_stop_called ]
+[128070421,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,30]
+
+[ 11-08 11:56:18.118 25949:25949 I/wm_on_restart_called ]
+[128070421,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:56:18.133 25949:25949 I/wm_on_start_called ]
+[128070421,com.android.camera.CameraLauncher,handleStartActivity,15]
+
+[ 11-08 11:56:18.162 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:18.185 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:18.195 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:18.591 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:18.600 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:18.646 25949:25949 I/wm_on_activity_result_called ]
+[128070421,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:56:18.651 25949:25949 I/wm_on_resume_called ]
+[128070421,com.android.camera.CameraLauncher,RESUME_ACTIVITY,5]
+
+[ 11-08 11:56:18.652 25949:25949 I/wm_on_top_resumed_gained_called ]
+[128070421,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:56:21.576 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=4]
+
+[ 11-08 11:56:22.434 25949:26026 I/jank_cuj_events_begin_request ]
+[81,1794119182434561000,4385845731645,4385845731876,1@0@com.android.MGC_8_9_097]
+
+[ 11-08 11:56:22.794 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119182794278000,4386205447645,4386205447876]
+
+[ 11-08 11:56:25.912 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=5]
+
+[ 11-08 11:56:27.187 25949:25949 I/wm_on_top_resumed_lost_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:27.189 25949:25949 I/wm_on_paused_called ]
+[128070421,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:56:27.618 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:56:27.623 25949:25949 I/wm_on_stop_called ]
+[128070421,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,4]
+
+[ 11-08 11:56:30.006 25949:25949 I/wm_on_restart_called ]
+[128070421,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:56:30.024 25949:25949 I/wm_on_start_called ]
+[128070421,com.android.camera.CameraLauncher,handleStartActivity,18]
+
+[ 11-08 11:56:30.053 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:30.073 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:30.084 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=5]
+
+[ 11-08 11:56:30.483 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:30.490 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:30.524 25949:25949 I/wm_on_activity_result_called ]
+[128070421,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:56:30.532 25949:25949 I/wm_on_resume_called ]
+[128070421,com.android.camera.CameraLauncher,RESUME_ACTIVITY,8]
+
+[ 11-08 11:56:30.532 25949:25949 I/wm_on_top_resumed_gained_called ]
+[128070421,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:56:30.901 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119190901691000,4394312861492,4394312861723]
+
+[ 11-08 11:56:31.437 25949:25949 I/wm_on_top_resumed_lost_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:31.439 25949:25949 I/wm_on_paused_called ]
+[128070421,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:56:31.857 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:56:31.864 25949:25949 I/wm_on_stop_called ]
+[128070421,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,4]
+
+[ 11-08 11:56:34.701 25949:25949 I/wm_on_restart_called ]
+[128070421,com.android.camera.CameraLauncher,performRestart,0]
+
+[ 11-08 11:56:34.726 25949:25949 I/wm_on_start_called ]
+[128070421,com.android.camera.CameraLauncher,handleStartActivity,26]
+
+[ 11-08 11:56:34.753 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:34.774 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:34.791 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=5]
+
+[ 11-08 11:56:35.189 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false]
+
+[ 11-08 11:56:35.196 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Draw frame after cancel]
+
+[ 11-08 11:56:35.231 25949:25949 I/wm_on_activity_result_called ]
+[128070421,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:56:35.236 25949:25949 I/wm_on_resume_called ]
+[128070421,com.android.camera.CameraLauncher,RESUME_ACTIVITY,6]
+
+[ 11-08 11:56:35.237 25949:25949 I/wm_on_top_resumed_gained_called ]
+[128070421,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:56:35.606 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119195606609000,4399017779031,4399017779261]
+
+[ 11-08 11:56:36.268 25949:25949 I/view_enqueue_input_event ]
+[Motion - Cancel,com.android.MGC_8_9_097/com.android.camera.CameraLauncher]
+
+[ 11-08 11:56:36.346 25949:25949 I/wm_on_top_resumed_lost_called ]
+[128070421,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:36.349 25949:25949 I/wm_on_paused_called ]
+[128070421,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 11:56:37.112 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:56:37.123 25949:25949 I/wm_on_stop_called ]
+[128070421,com.android.camera.CameraLauncher,LIFECYCLER_STOP_ACTIVITY,8]
+
+[ 11-08 11:56:37.145 25949:25949 I/wm_on_destroy_called ]
+[128070421,com.android.camera.CameraLauncher,performDestroy,13]
+
+[ 11-08 11:56:41.529 25949:25949 I/wm_on_create_called ]
+[264707015,com.android.camera.CameraLauncher,performCreate,36]
+
+[ 11-08 11:56:41.530 25949:25949 I/wm_on_start_called ]
+[264707015,com.android.camera.CameraLauncher,handleStartActivity,1]
+
+[ 11-08 11:56:41.531 25949:25949 I/wm_on_resume_called ]
+[264707015,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:56:41.535 25949:25949 I/wm_on_top_resumed_gained_called ]
+[264707015,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:41.653 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:41.654 25949:25949 I/wm_on_top_resumed_lost_called ]
+[264707015,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 11:56:41.655 25949:25949 I/wm_on_paused_called ]
+[264707015,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 11:56:41.683 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:41.684 25949:26026 I/jank_cuj_events_cancel_request ]
+[81,1794119201684200000,4405095654954,4405095654954]
+
+[ 11-08 11:56:41.684 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119201684543000,4405095714108,4405095714108]
+
+[ 11-08 11:56:41.816 25949:25949 I/wm_on_activity_result_called ]
+[264707015,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 11:56:41.817 25949:25949 I/wm_on_resume_called ]
+[264707015,com.android.camera.CameraLauncher,RESUME_ACTIVITY,1]
+
+[ 11-08 11:56:41.817 25949:25949 I/wm_on_top_resumed_gained_called ]
+[264707015,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 11:56:42.290 25949:26026 I/jank_cuj_events_end_request ]
+[81,1794119202290269000,4405701438723,4405701438954]
+
+[ 11-08 11:56:44.927 25949:25949 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:57.813 27406:27406 I/wm_on_create_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,performCreate,63]
+
+[ 11-08 11:56:57.814 27406:27406 I/wm_on_start_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,handleStartActivity,0]
+
+[ 11-08 11:56:57.816 27406:27406 I/wm_on_resume_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:56:57.931 27406:27406 I/viewroot_draw_event ]
+[VRI[CameraActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:56:57.979 27406:27406 I/wm_on_top_resumed_gained_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:56:57.980 27406:27406 I/wm_on_top_resumed_lost_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:56:57.982 27406:27406 I/wm_on_paused_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,performPause,1]
+
+[ 11-08 11:56:58.118 27406:27406 I/wm_on_activity_result_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,ACTIVITY_RESULT]
+
+[ 11-08 11:56:58.118 27406:27406 I/wm_on_resume_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,RESUME_ACTIVITY,0]
+
+[ 11-08 11:56:58.120 27406:27406 I/wm_on_top_resumed_gained_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,topWhenResuming]
+
+[ 11-08 11:56:58.696 27406:27594 I/jank_cuj_events_end_request ]
+[81,1794119218696621000,4422107790955,4422107791032]
+
+[ 11-08 11:56:58.937 27406:27406 I/viewroot_draw_event ]
+[VRI[CameraActivity],reportDrawFinished seqId=0]
+
+[ 11-08 11:57:11.972 27406:27406 I/wm_on_top_resumed_lost_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,topStateChangedWhenResumed]
+
+[ 11-08 11:57:11.976 27406:27406 I/wm_on_paused_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,performPause,3]
+
+[ 11-08 11:57:12.386 27406:27406 I/viewroot_draw_event ]
+[VRI[CameraActivity],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 11:57:12.396 27406:27406 I/wm_on_stop_called ]
+[141815535,com.google.android.apps.camera.legacy.app.activity.main.CameraActivity,STOP_ACTIVITY_ITEM,7]
+
+[ 11-08 12:04:20.442 28298:28298 I/wm_on_create_called ]
+[44849111,com.android.camera.CameraLauncher,performCreate,59]
+
+[ 11-08 12:04:20.443 28298:28298 I/wm_on_start_called ]
+[44849111,com.android.camera.CameraLauncher,handleStartActivity,0]
+
+[ 11-08 12:04:20.445 28298:28298 I/wm_on_resume_called ]
+[44849111,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 12:04:20.462 28298:28298 I/wm_on_top_resumed_gained_called ]
+[44849111,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 12:04:20.553 28298:28298 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 12:04:20.594 28298:28298 I/wm_on_top_resumed_lost_called ]
+[44849111,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 12:04:20.595 28298:28298 I/wm_on_paused_called ]
+[44849111,com.android.camera.CameraLauncher,performPause,1]
+
+[ 11-08 12:04:20.613 28298:28298 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 12:04:20.616 28298:28356 I/jank_cuj_events_cancel_request ]
+[81,1794119660616358000,4864027527982,4864027528212]
+
+[ 11-08 12:04:20.616 28298:28356 I/jank_cuj_events_end_request ]
+[81,1794119660616409000,4864027578135,4864027578366]
+
+[ 11-08 12:04:20.731 28298:28298 I/wm_on_activity_result_called ]
+[44849111,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 12:04:20.731 28298:28298 I/wm_on_resume_called ]
+[44849111,com.android.camera.CameraLauncher,RESUME_ACTIVITY,0]
+
+[ 11-08 12:04:20.731 28298:28298 I/wm_on_top_resumed_gained_called ]
+[44849111,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 12:04:21.238 28298:28356 I/jank_cuj_events_end_request ]
+[81,1794119661238318000,4864649487366,4864649487597]
+
+[ 11-08 12:04:21.591 28298:28298 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 12:04:25.165 28298:28356 I/jank_cuj_events_begin_request ]
+[81,1794119665164931000,4868576101213,4868576101443,1@1@com.android.MGC_8_9_097]
+
+[ 11-08 12:04:25.528 28298:28356 I/jank_cuj_events_end_request ]
+[81,1794119665528244000,4868939428828,4868939428905]
+
+[ 11-08 12:05:01.573 28298:28298 I/wm_on_top_resumed_lost_called ]
+[44849111,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 12:05:01.579 28298:28298 I/wm_on_paused_called ]
+[44849111,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 12:05:02.263 28298:28298 I/viewroot_draw_event ]
+[VRI[CameraLauncher],Not drawing due to not visible. Reason=!mAppVisible && !mForceDecorViewVisibility]
+
+[ 11-08 12:05:02.282 28298:28298 I/wm_on_stop_called ]
+[44849111,com.android.camera.CameraLauncher,STOP_ACTIVITY_ITEM,16]
+
+[ 11-08 12:12:47.499 28913:28913 I/wm_on_create_called ]
+[127703020,com.android.camera.CameraLauncher,performCreate,611]
+
+[ 11-08 12:12:47.514 28913:28913 I/wm_on_start_called ]
+[127703020,com.android.camera.CameraLauncher,handleStartActivity,6]
+
+[ 11-08 12:12:47.520 28913:28913 I/wm_on_resume_called ]
+[127703020,com.android.camera.CameraLauncher,RESUME_ACTIVITY,2]
+
+[ 11-08 12:12:47.553 28913:28913 I/wm_on_top_resumed_gained_called ]
+[127703020,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 12:12:48.426 28913:28913 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 12:12:48.914 28913:28913 I/wm_on_top_resumed_lost_called ]
+[127703020,com.android.camera.CameraLauncher,topStateChangedWhenResumed]
+
+[ 11-08 12:12:48.917 28913:28913 I/wm_on_paused_called ]
+[127703020,com.android.camera.CameraLauncher,performPause,2]
+
+[ 11-08 12:12:49.076 28913:28913 I/viewroot_draw_event ]
+[VRI[CameraLauncher],reportDrawFinished seqId=0]
+
+[ 11-08 12:12:49.095 28913:28913 I/wm_on_activity_result_called ]
+[127703020,com.android.camera.CameraLauncher,ACTIVITY_RESULT]
+
+[ 11-08 12:12:49.097 28913:28913 I/wm_on_resume_called ]
+[127703020,com.android.camera.CameraLauncher,RESUME_ACTIVITY,2]
+
+[ 11-08 12:12:49.099 28913:28913 I/wm_on_top_resumed_gained_called ]
+[127703020,com.android.camera.CameraLauncher,topWhenResuming]
+
+[ 11-08 12:12:49.260 28913:28995 I/jank_cuj_events_end_request ]
+[81,1794120169260666000,5372671868935,5372671870396]
+
+--------- beginning of main
+[ 11-08 12:12:56.169 29197:29197 W/oid.MGC_8_9_097 ]
+Method ekl bqr.a(android.content.Context, java.lang.String, int) failed lock verification and will run slower.
+Common causes for lock verification issues are non-optimized dex code
+and incorrect proguard optimizations.
+
+[ 11-08 12:12:56.191 29197:29224 D/nativeloader ]
+Load /data/app/~~ilR1Ekc5W8t5ubAgpcgroQ==/com.android.MGC_8_9_097-fwkylJM8AW-btGlu11lY8A==/lib/arm64/libnative_crash_handler_jni.so using class loader ns clns-7 (caller=/data/app/~~ilR1Ekc5W8t5ubAgpcgroQ==/com.android.MGC_8_9_097-fwkylJM8AW-btGlu11lY8A==/base.apk): ok
+
+[ 11-08 12:12:56.192 29197:29197 W/CAM_A    ]
+Camera HAL package not found.
+
+
+[ 11-08 12:12:56.192 29197:29197 W/CAM_A    ]
+Camera HAL package not found.
+
+
+[ 11-08 12:12:56.192 29197:29197 W/CAM_A    ]
+Called onCreate
+
+
+[ 11-08 12:12:56.193 29197:29223 W/oid.MGC_8_9_097 ]
+Method boolean ktp.handleMessage(android.os.Message) failed lock verification and will run slower.
+
+[ 11-08 12:12:56.194 29197:29197 E/WARNING!!! ]
+Cannot start the Google Camera on an unsupported device
+
+[ 11-08 12:12:56.195 29197:29197 I/CameraManagerGlobal ]
+Connecting to camera service
+
+[ 11-08 12:12:56.196 29197:29226 W/oid.MGC_8_9_097 ]
+Method void kva.p(kvs, java.util.Set) failed lock verification and will run slower.
+
+[ 11-08 12:12:56.196 29197:29226 E/oid.MGC_8_9_097 ]
+hiddenapi: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (runtime_flags=0, domain=core-platform, api=max-target-o) from Lj$/util/DesugarCollections; (domain=app, TargetSdkVersion=29) using reflection: denied
+
+[ 11-08 12:12:56.196 29197:29226 E/oid.MGC_8_9_097 ]
+hiddenapi: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (runtime_flags=0, domain=core-platform, api=max-target-o) from Lj$/util/DesugarCollections; (domain=app, TargetSdkVersion=29) using reflection: denied
+
+[ 11-08 12:12:56.196 29197:29226 E/oid.MGC_8_9_097 ]
+hiddenapi: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (runtime_flags=0, domain=core-platform, api=max-target-o) from Lj$/util/DesugarCollections; (domain=app, TargetSdkVersion=29) using reflection: denied
+
+[ 11-08 12:12:56.198 29197:29197 I/CameraManagerGlobal ]
+currentDeviceId :0  mCameraId: 0
+
+[ 11-08 12:12:56.199 29197:29197 I/CameraManagerGlobal ]
+currentDeviceId :0  mCameraId: 1
+
+[ 11-08 12:12:56.199 29197:29197 I/CameraManagerGlobal ]
+currentDeviceId :0  mCameraId: 2
+
+[ 11-08 12:12:56.199 29197:29197 I/CameraManagerGlobal ]
+mDeviceId :0  mPackageNames: com.android.MGC_8_9_097
+
+[ 11-08 12:12:56.199 29197:29197 I/CameraManagerGlobal ]
+camera num :2
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_getBit [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_colorFilterArrangement [ID = 0] ]
+OK because = 3
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_and_ADD_android.lens.facing [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_and_ADD_android.control.aeAvailableModes [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_and_ADD_android.lens.info.availableFocalLengths [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_and_ADD_android.lens.info.availableApertures [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/TEST_and_ADD_android.sensor.info.physicalSize [ID = 0] ]
+OK
+
+[ 11-08 12:12:56.203 29197:29197 E/ALL_TEST [ID = 0] ]
+PASSED
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_getBit [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_colorFilterArrangement [ID = 1] ]
+OK because = 2
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_and_ADD_android.lens.facing [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_and_ADD_android.control.aeAvailableModes [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_and_ADD_android.lens.info.availableFocalLengths [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_and_ADD_android.lens.info.availableApertures [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/TEST_and_ADD_android.sensor.info.physicalSize [ID = 1] ]
+OK
+
+[ 11-08 12:12:56.204 29197:29197 E/ALL_TEST [ID = 1] ]
+PASSED
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_getBit [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_colorFilterArrangement [ID = 2] ]
+OK because = 1
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_and_ADD_android.lens.facing [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_and_ADD_android.control.aeAvailableModes [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_and_ADD_android.lens.info.availableFocalLengths [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_and_ADD_android.lens.info.availableApertures [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/TEST_and_ADD_android.sensor.info.physicalSize [ID = 2] ]
+OK
+
+[ 11-08 12:12:56.205 29197:29197 E/ALL_TEST [ID = 2] ]
+PASSED
+
+[ 11-08 12:12:56.222 29197:29197 E/FOUND_LENSES ]
+ [ 0 1 2 ]
+
+[ 11-08 12:12:56.222 29197:29197 E/AFTER_BLACK_LIST_LENSES ]
+ [ 0 1 2 ]
+
+[ 11-08 12:12:56.222 29197:29197 E/SORTS_LENSES ]
+ [ 2 0 1 ]
+
+[ 11-08 12:12:56.222 29197:29197 E/AFTER_HIDING_LENSES ]
+ [ 2 0 1 ]
+
+[ 11-08 12:12:56.224 29197:29197 E/LENS_NOT_SUPPORT_RAW [ID = 2] ]
+REMOVED
+
+[ 11-08 12:12:56.226 29197:29197 E/TOGGLE_DISTRIBUTION_BACK_LENSES ]
+ [ 0 ]
+
+[ 11-08 12:12:56.226 29197:29197 E/TOGGLE_DISTRIBUTION_FRONT_LENSES ]
+ [ 1 ]
+
+--------- beginning of system
+[ 11-08 12:12:56.229 29197:29197 D/MbrainDebugManagerImpl ]
+getService failed
+
+[ 11-08 12:12:56.245 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/x-adpcm-dvi-ima
+
+[ 11-08 12:12:56.261 29197:29229 D/nativeloader ]
+Load /data/app/~~ilR1Ekc5W8t5ubAgpcgroQ==/com.android.MGC_8_9_097-fwkylJM8AW-btGlu11lY8A==/lib/arm64/libgcastartup.so using class loader ns clns-7 (caller=/data/app/~~ilR1Ekc5W8t5ubAgpcgroQ==/com.android.MGC_8_9_097-fwkylJM8AW-btGlu11lY8A==/base.apk): ok
+
+[ 11-08 12:12:56.266 29197:29197 D/nativeloader ]
+Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+
+[ 11-08 12:12:56.267 29197:29197 I/PowerHalWrapper ]
+PowerHalWrapper.getInstance 
+
+[ 11-08 12:12:56.268 29197:29197 I/M-ProMotion ]
+M-ProMotion is disabled
+
+[ 11-08 12:12:56.268 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/x-adpcm-dvi-ima
+
+[ 11-08 12:12:56.269 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/x-adpcm-ms
+
+[ 11-08 12:12:56.269 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/x-adpcm-ms
+
+[ 11-08 12:12:56.269 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/alac
+
+[ 11-08 12:12:56.269 29197:29225 W/AudioCapabilities ]
+Unsupported mime audio/alac
+
+[ 11-08 12:12:56.275 29197:29225 W/VideoCapabilities ]
+Unsupported mime image/vnd.android.heic
+
+[ 11-08 12:12:56.275 29197:29225 W/VideoCapabilities ]
+Unsupported mime image/vnd.android.heic
+
+[ 11-08 12:12:56.275 29197:29225 W/VideoCapabilities ]
+Unsupported mime image/vnd.android.heic
+
+[ 11-08 12:12:56.276 29197:29225 W/VideoCapabilities ]
+Unsupported mime image/vnd.android.heic
+
+[ 11-08 12:12:56.289 29197:29229 W/CAM_CameraDeviceVerifie ]
+Tag CameraDeviceVerifier is 1 chars longer than limit.
+
+[ 11-08 12:12:56.293 29197:29225 E/HUAWEI_CAPTURE_RAW_STREAM_CONFIGURATIONS ]
+Not Support ID = 0
+
+[ 11-08 12:12:56.296 29197:29225 E/FIX_Landroid/graphics/Rect; = SENSOR_INFO_ACTIVE_ARRAY_SIZE ]
+Rect(0, 0 - 4624, 3472)
+
+[ 11-08 12:12:56.296 29197:29225 E/FIX_SENSOR_INFO_ACTIVE_ARRAY_SIZE ]
+Rect(0, 0 - 4624, 3472)
+
+[ 11-08 12:12:56.296 29197:29225 E/FIX_SENSOR_INFO_PRE_CORRECTION_ACTIVE_ARRAY_SIZE ]
+Rect(0, 0 - 4624, 3472)
+
+[ 11-08 12:12:56.296 29197:29225 E/FIX_SENSOR_INFO_PIXEL_ARRAY_SIZE ]
+4625x3473
+
+[ 11-08 12:12:56.296 29197:29225 E/FIX_SENSOR_INFO_PHYSICAL_SIZE ]
+4.624x3.472
+
+[ 11-08 12:12:56.336 29197:29225 V/MandatoryStreamCombination ]
+Device is not able to output 10-bit!
+
+[ 11-08 12:12:56.407 29197:29225 E/HUAWEI_CAPTURE_RAW_STREAM_CONFIGURATIONS ]
+Not Support ID = 1
+
+[ 11-08 12:12:56.408 29197:29225 E/FIX_Landroid/graphics/Rect; = SENSOR_INFO_ACTIVE_ARRAY_SIZE ]
+Rect(0, 0 - 4208, 3120)
+
+[ 11-08 12:12:56.442 29197:29225 V/MandatoryStreamCombination ]
+Device is not able to output 10-bit!
+
+[ 11-08 12:12:56.502 29197:29225 D/skia     ]
+SkJpegCodec::onGetPixels + (756, 1008)
+
+[ 11-08 12:12:56.516 29197:29225 D/skia     ]
+SkJpegCodec::onGetPixels -
+
+[ 11-08 12:12:56.623 29197:29229 D/OPENCL_ICD_LOADER ]
+initCLTraceLevel sCLTraceLevel = 0
+
+
+[ 11-08 12:12:56.624 29197:29229 D/OPENCL_ICD_LOADER ]
+initCLTraceLevel CL_TARGET_OPENCL_VERSION = 300
+
+
+[ 11-08 12:12:56.624 29197:29229 D/OPENCL_ICD_LOADER ]
+Init clImportMemoryARM_fptr 0x7c4af0b5a0
+
+
+[ 11-08 12:12:56.626 29197:29229 I/tflite   ]
+Initialized TensorFlow Lite runtime.
+
+[ 11-08 12:12:56.630 29197:29249 I/tflite   ]
+Replacing 271 out of 271 node(s) with delegate (TfLiteGpuDelegate_New) node, yielding 1 partitions for the whole graph.
+
+[ 11-08 12:12:56.661 29197:29249 D/libMEOW  ]
+meow new tls: 0x7cc5e85490
+
+[ 11-08 12:12:56.661 29197:29249 D/libMEOW  ]
+meow reload base cfg path: na
+
+[ 11-08 12:12:56.661 29197:29249 D/libMEOW  ]
+meow reload overlay cfg path: na
+
+[ 11-08 12:12:56.662 29197:29249 W/QT       ]
+qt_process_init() called
+
+[ 11-08 12:12:56.662 29197:29249 E/QT       ]
+[QT]file does not exist
+
+[ 11-08 12:12:56.662 29197:29249 W/QT       ]
+Support!!
+
+[ 11-08 12:12:56.662 29197:29249 D/libMEOW  ]
+applied 1 plugins for [com.android.MGC_8_9_097]:
+
+[ 11-08 12:12:56.663 29197:29249 D/libMEOW  ]
+  plugin 1: [libMEOW_gift.so]:
+
+[ 11-08 12:12:56.666 29197:29249 E/native   ]
+E0000 00:00:1794120176.666284   29249 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: GL sharing is not supported
+
+
+[ 11-08 12:12:56.666 29197:29249 E/native   ]
+E0000 00:00:1794120176.666575   29249 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: fast GL to CL sync is not supported
+
+
+[ 11-08 12:12:56.965 29197:29250 D/libMEOW  ]
+meow new tls: 0x7cc5ea54b0
+
+[ 11-08 12:12:56.965 29197:29250 D/libMEOW  ]
+applied 1 plugins for [com.android.MGC_8_9_097]:
+
+[ 11-08 12:12:56.965 29197:29250 D/libMEOW  ]
+  plugin 1: [libMEOW_gift.so]:
+
+[ 11-08 12:12:57.007 29197:29225 W/CAM_A    ]
+Failed to throttle the executor!
+
+
+[ 11-08 12:12:57.050 29197:29252 D/libMEOW  ]
+meow new tls: 0x7cc5ab50c0
+
+[ 11-08 12:12:57.050 29197:29252 D/libMEOW  ]
+applied 1 plugins for [com.android.MGC_8_9_097]:
+
+[ 11-08 12:12:57.050 29197:29252 D/libMEOW  ]
+  plugin 1: [libMEOW_gift.so]:
+
+[ 11-08 12:12:57.113 29197:29229 W/CAM_A    ]
+Expected firefly to be initialized, but it wasn't. Initializing again.
+
+
+[ 11-08 12:12:57.232 29197:29253 I/tflite   ]
+Replacing 71 out of 71 node(s) with delegate (TfLiteGpuDelegate_New) node, yielding 1 partitions for the whole graph.
+
+[ 11-08 12:12:57.251 29197:29253 E/native   ]
+E0000 00:00:1794120177.250948   29253 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: GL sharing is not supported
+
+
+[ 11-08 12:12:57.251 29197:29253 E/native   ]
+E0000 00:00:1794120177.251305   29253 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: fast GL to CL sync is not supported
+
+
+[ 11-08 12:12:57.301 29197:29234 W/libc     ]
+Access denied finding property "ro.hardware.chipname"
+
+[ 11-08 12:12:57.303 29197:29234 I/tflite   ]
+Created TensorFlow Lite XNNPACK delegate for CPU.
+
+[ 11-08 12:12:57.304 29197:29234 I/tflite   ]
+Replacing 195 out of 195 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for the whole graph.
+
+[ 11-08 12:12:57.341 29197:29254 I/tflite   ]
+Replacing 76 out of 76 node(s) with delegate (TfLiteGpuDelegate_New) node, yielding 1 partitions for the whole graph.
+
+[ 11-08 12:12:57.359 29197:29254 E/native   ]
+E0000 00:00:1794120177.359448   29254 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: GL sharing is not supported
+
+
+[ 11-08 12:12:57.359 29197:29254 E/native   ]
+E0000 00:00:1794120177.359816   29254 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: fast GL to CL sync is not supported
+
+
+[ 11-08 12:12:57.449 29197:29255 I/tflite   ]
+Replacing 76 out of 76 node(s) with delegate (TfLiteGpuDelegate_New) node, yielding 1 partitions for the whole graph.
+
+[ 11-08 12:12:57.465 29197:29255 E/native   ]
+E0000 00:00:1794120177.465545   29255 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: GL sharing is not supported
+
+
+[ 11-08 12:12:57.465 29197:29255 E/native   ]
+E0000 00:00:1794120177.465955   29255 tf_lite_error_reporter.cc:15] TfLiteGpuDelegate: fast GL to CL sync is not supported
+
+

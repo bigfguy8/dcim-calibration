@@ -23,3 +23,13 @@ local.properties
 *.pem
 *.key
 .dyad/
+# Added by agent-config-audit 2026-11-24
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+**/.claude/settings.local.json
+*.pem
+*.key
+id_rsa*
+

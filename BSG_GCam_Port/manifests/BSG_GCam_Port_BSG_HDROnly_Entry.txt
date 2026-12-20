@@ -1,0 +1,4 @@
+# BSG GCam Port — LXX521 / Sony IMX682 BSG_HDROnly Entry
+Generated: 2026-11-08T10:03:41+05:30
+Profile: BSG_HDROnly
+SHA-256: c4e8735a34196932e24daa2704f6ff2a7f75a7cbe17d753f9c1038fe05ef17ff
