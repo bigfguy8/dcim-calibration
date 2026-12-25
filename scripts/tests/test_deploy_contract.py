@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -24,19 +25,49 @@ DEPLOY = SCRIPTS / "deploy_profiles.sh"
 XML_DIR = REPO / "configs" / "xml"
 
 
+def _find_bash() -> str:
+    if os.name == "nt":
+        candidates = [
+            r"C:\Program Files\Git\bin\bash.exe",
+            r"C:\Program Files\Git\usr\bin\bash.exe",
+            shutil.which("bash") or "",
+        ]
+        for candidate in candidates:
+            # WSL bash cannot see Windows temp paths; only accept a MSYS/Git bash.
+            if candidate and Path(candidate).is_file() and "system32" not in candidate.lower():
+                return candidate
+    else:
+        for candidate in (shutil.which("bash"), "/bin/bash", "/usr/bin/bash"):
+            if candidate and Path(candidate).is_file():
+                return candidate
+    raise unittest.SkipTest("bash is required to run scripts/deploy_profiles.sh")
+
+
 def _run_deploy(*args: str, env_extra: dict[str, str] | None = None) -> subprocess.CompletedProcess:
+    bash = _find_bash()
     env = dict(os.environ)
     env.pop("CALIB_LMC_DIR", None)
     env.pop("DCIM_LMC_DIR", None)
     if env_extra:
         env.update(env_extra)
-    return subprocess.run(
-        [str(DEPLOY), *args],
-        capture_output=True,
-        text=True,
-        env=env,
-        cwd=str(REPO),
-    )
+    # The script calls python3; expose the test interpreter under that name so
+    # it resolves the same on Windows/MSYS where python3 may be a store stub.
+    with tempfile.TemporaryDirectory(prefix="deploy_shim_") as shim_dir:
+        shim = Path(shim_dir) / "python3"
+        shim.write_text(
+            f'#!/usr/bin/env bash\nexec "{Path(sys.executable).as_posix()}" "$@"\n',
+            encoding="utf-8",
+            newline="\n",
+        )
+        os.chmod(shim, 0o755)
+        env["PATH"] = shim_dir + os.pathsep + env.get("PATH", "")
+        return subprocess.run(
+            [bash, str(DEPLOY), *args],
+            capture_output=True,
+            text=True,
+            env=env,
+            cwd=str(REPO),
+        )
 
 
 def _dir_hash(root: Path) -> str:

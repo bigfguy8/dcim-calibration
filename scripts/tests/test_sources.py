@@ -50,7 +50,8 @@ class SourcesRegistryTests(unittest.TestCase):
         self.assertIn("[PASS]", out)
         code, out = self._run(["remove", "--name", "fix", "--yes"])
         self.assertEqual(code, 0, out)
-        registry = json.load(open(self.reg, encoding="utf-8"))
+        with open(self.reg, encoding="utf-8") as handle:
+            registry = json.load(handle)
         self.assertEqual([e["name"] for e in registry["sources"]], [])
 
     def test_verify_detects_drift(self):

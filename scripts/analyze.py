@@ -82,14 +82,15 @@ except Exception:  # pragma: no cover - same directory, should import
     _HAS_MTF = False
 
 
+REPO_ROOT = Path(__file__).resolve().parent.parent
 MGC_VERSION = "MGC 8.9 BSG"
-GATES_JSON_PATH = Path(__file__).resolve().parent.parent / "configs" / "gates.json"
+GATES_JSON_PATH = REPO_ROOT / "configs" / "gates.json"
 
 
 def _git_short_sha() -> str:
     try:
         out = subprocess.run(
-            ["git", "-C", str(Path(__file__).resolve().parent.parent),
+            ["git", "-C", str(REPO_ROOT),
              "rev-parse", "--short", "HEAD"],
             capture_output=True, text=True, timeout=5,
         )
@@ -117,17 +118,16 @@ def build_provenance(profile: str | None, mtf_method: str) -> dict[str, Any]:
     profile_name = profile or "unknown"
     if profile:
         candidates = [
-            Path(__file__).resolve().parent.parent / "configs" / "xml" / f"LXX521_{profile}.xml",
-            Path(__file__).resolve().parent.parent / "configs" / "xml" / f"{profile}.xml",
+            REPO_ROOT / "configs" / "xml" / f"LXX521_{profile}.xml",
+            REPO_ROOT / "configs" / "xml" / f"{profile}.xml",
         ]
         for candidate in candidates:
             if candidate.is_file():
                 profile_sha = _sha256_file(candidate)
                 break
     gates_sha = _sha256_file(GATES_JSON_PATH)
-    gates_source = (
-        f"{GATES_JSON_PATH} (sha256 {gates_sha})" if gates_sha else str(GATES_JSON_PATH)
-    )
+    gates_rel = GATES_JSON_PATH.relative_to(REPO_ROOT).as_posix()
+    gates_source = f"{gates_rel} (sha256 {gates_sha})" if gates_sha else gates_rel
     return {
         "tool_version": _git_short_sha(),
         "profile_name": profile_name,

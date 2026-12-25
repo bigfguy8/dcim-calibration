@@ -141,7 +141,8 @@ def triage(candidates_dir, reference_path, out_dir):
     entries = []
     for name in candidate_files:
         path = os.path.join(candidates_dir, name)
-        data = open(path, "rb").read()
+        with open(path, "rb") as handle:
+            data = handle.read()
         cand_keys = _keys(path)
         delta = _delta(ref_keys, cand_keys)
         validation = validate_source(path, kind_override="lmc84")

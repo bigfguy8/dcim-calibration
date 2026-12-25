@@ -18,7 +18,7 @@ Balanced companion to the V4.1 texture-first production profile.
 
 ## Preserved
 
-- `cw_rg_key*` = `0.5725` (calibrated IMX682 white balance)
+- `cw_rg_key*` = `0.5925` (calibrated IMX682 white balance)
 - All colour, tone-curve, HDR-region and lens keys not listed above
 
 ## Quality gates

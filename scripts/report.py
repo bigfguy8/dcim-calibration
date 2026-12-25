@@ -526,7 +526,12 @@ def main(argv: list[str] | None = None) -> int:
     gates_path = args.gates
     if gates_path is None:
         embedded = _embedded_gates_source(args.inputs)
-        gates_path = Path(embedded) if embedded else DEFAULT_GATES_PATH
+        if embedded:
+            gates_path = Path(embedded)
+            if not gates_path.is_absolute():
+                gates_path = REPO_ROOT / gates_path
+        else:
+            gates_path = DEFAULT_GATES_PATH
     eff_day, eff_night = load_gates(gates_path)
 
     summary = build_summary(records, day_gates=eff_day, night_gates=eff_night)
