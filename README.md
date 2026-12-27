@@ -105,6 +105,16 @@ There is no hardcoded destination: pass `--dest DIR` or set `CALIB_LMC_DIR`.
 The optional `LXX521_NIGHT.xml` remains in `configs/xml/` for night sessions
 and is archived by `--prune` when it is not part of the active pair.
 
+The optional `LXX521_BEST.xml` is the all-round daylight composition of the
+repository evidence: generated from `LXX521_TEX.xml` by
+`scripts/make_best_profile.py`, with the delta table, sources and
+NOT-DEVICE-VALIDATED status in `configs/xml/LXX521_BEST.status.md`. It is not
+part of the active deploy pair and is checked by:
+
+```bash
+python3 scripts/make_best_profile.py --check
+```
+
 ### Tests
 
 ```bash
