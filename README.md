@@ -13,6 +13,9 @@ Automated optical calibration, testing, and configuration management for the **L
 * **Active Profiles:** 
   * `LXX521_TEX.xml` (V4.1 Texture-First Production Profile)
   * `LXX521_AI.xml` (Balanced Computational Variant)
+* **Optional Profiles:**
+  * `LXX521_BEST.xml` (All-round daylight profile)
+  * `LXX521_NIGHT.xml` (Handheld night profile)
 
 ---
 
@@ -114,6 +117,30 @@ part of the active deploy pair and is checked by:
 ```bash
 python3 scripts/make_best_profile.py --check
 ```
+
+All three profiles can also be generated and checked by the native Blood
+builder in `gcam_lxx521/`:
+
+```bash
+cd gcam_lxx521
+blood build -o ../build/gcam_lxx521
+
+cd ..
+./build/gcam_lxx521 --profile best   # writes configs/xml/LXX521_BEST.xml
+./build/gcam_lxx521 --profile ai     # writes configs/xml/LXX521_AI.xml
+./build/gcam_lxx521 --profile night  # writes configs/xml/LXX521_NIGHT.xml
+./build/gcam_lxx521 --profile best --check
+./build/gcam_lxx521 --profile ai --check
+./build/gcam_lxx521 --profile night --check
+```
+
+The builder accepts `--source`, `--output`, `--schema`, and `--profile
+best|ai|night`. It matches the canonical `BEST`/`AI` bytes and the `NIGHT`
+content with newline normalization, preserves CRLF when overwriting an existing
+CRLF target, and enforces structural validation plus the new-schema-violations
+gate relative to the source baseline. See `gcam_lxx521/README.md` for details,
+including the documented `NIGHT` `lib_lumanoise_key` variant-slot exception.
+To run its tests: `cd gcam_lxx521 && blood test`.
 
 ### Tests
 

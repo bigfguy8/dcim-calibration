@@ -1,0 +1,5 @@
+Package {
+    name: "gcam_lxx521"
+    version: "0.1.0"
+    entry: "gcam_lxx521.main"
+}

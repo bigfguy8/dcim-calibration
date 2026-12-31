@@ -1,0 +1,266 @@
+namespace gcam_lxx521
+
+fn make_filler(count: u64) -> str {
+    let parts = Vec.new<str>()
+    let i = 0u64
+    while i < count {
+        parts.push("<string name=\"k${i}\">v${i}</string>")
+        i = i + 1u64
+    }
+    std.text.join(parts, "")
+}
+
+fn make_profile_map(extra: str, filler_count: u64) -> str {
+    "<map>${extra}${make_filler(filler_count)}</map>"
+}
+
+fn make_synthetic_source(deltas: Vec<Delta>, newline: str) -> str {
+    let parts = Vec.new<str>()
+    parts.push("<?xml version='1.0' encoding='utf-8'?>")
+    parts.push("<map>")
+    for delta in deltas {
+        let suffix = match delta.scope {
+            Scope.Main => "",
+            Scope.Variants => "_front",
+            Scope.Numbered => "_2",
+            Scope.All => "",
+        }
+        parts.push("<string name=\"${delta.key}${suffix}\">${delta.old}</string>")
+    }
+    parts.push("</map>")
+    std.text.join(parts, newline)
+}
+
+test "test_scope_matching" {
+    assert scope_allows(Scope.All, "x", "x")
+    assert scope_allows(Scope.All, "x_front", "x")
+    assert scope_allows(Scope.All, "x_pro", "x")
+    assert scope_allows(Scope.All, "x_ldr", "x")
+    assert scope_allows(Scope.All, "x_2", "x")
+    assert scope_allows(Scope.All, "x_9", "x")
+    assert !scope_allows(Scope.All, "x_1", "x")
+    assert !scope_allows(Scope.All, "x_bad", "x")
+    assert !scope_allows(Scope.All, "y", "x")
+
+    assert scope_allows(Scope.Main, "x", "x")
+    assert !scope_allows(Scope.Main, "x_front", "x")
+    assert !scope_allows(Scope.Main, "x_2", "x")
+
+    assert scope_allows(Scope.Variants, "x_front", "x")
+    assert scope_allows(Scope.Variants, "x_pro", "x")
+    assert scope_allows(Scope.Variants, "x_ldr", "x")
+    assert scope_allows(Scope.Variants, "x_2", "x")
+    assert scope_allows(Scope.Variants, "x_9", "x")
+    assert !scope_allows(Scope.Variants, "x", "x")
+    assert !scope_allows(Scope.Variants, "x_1", "x")
+    assert !scope_allows(Scope.Variants, "x_10", "x")
+
+    assert scope_allows(Scope.Numbered, "x_2", "x")
+    assert scope_allows(Scope.Numbered, "x_9", "x")
+    assert !scope_allows(Scope.Numbered, "x", "x")
+    assert !scope_allows(Scope.Numbered, "x_front", "x")
+    assert !scope_allows(Scope.Numbered, "x_pro", "x")
+    assert !scope_allows(Scope.Numbered, "x_1", "x")
+}
+
+test "test_profile_delta_tables" {
+    let best = deltas_for(Profile.Best)
+    assert best.len() == 12u64
+    assert best[0u64].key == "pref_frames_hdr_key"
+    assert best[0u64].old == "0"
+    assert best[0u64].new == "2"
+    assert best[0u64].scope == Scope.All
+    assert best[11u64].key == "cw_rg_key"
+    assert best[11u64].old == "0.5925"
+    assert best[11u64].new == "0.4500"
+    assert best[11u64].scope == Scope.Numbered
+
+    let ai = deltas_for(Profile.Ai)
+    assert ai.len() == 8u64
+    assert ai[0u64].key == "pref_frames_hdr_key"
+    assert ai[7u64].key == "lib_sharpnessb_key"
+    assert ai[7u64].new == "1.1"
+
+    let night = deltas_for(Profile.Night)
+    assert night.len() == 16u64
+    assert night[0u64].key == "pref_camera_hdr_plus_key"
+    assert night[0u64].old == "auto"
+    assert night[0u64].new == "enhanced"
+    assert night[15u64].key == "pref_gamma_curve_mode_key"
+    assert night[15u64].old == "-1"
+    assert night[15u64].new == "0"
+}
+
+test "test_apply_delta_scopes_and_preserves_bytes" {
+    let xml = "<map>\n  <string name=\"x\">0</string>\n  <string name=\"x_front\">0</string>\n  <string name=\"x_2\">0</string>\n  <string name=\"x_1\">0</string>\n</map>"
+    let variants = make_delta("x", "0", "7", "test", Scope.Variants)
+    let result = apply_delta(xml, variants)?
+    let (out, changed) = result
+    assert changed.len() == 2u64
+    assert out == "<map>\n  <string name=\"x\">0</string>\n  <string name=\"x_front\">7</string>\n  <string name=\"x_2\">7</string>\n  <string name=\"x_1\">0</string>\n</map>"
+
+    let main_only = make_delta("x", "0", "7", "test", Scope.Main)
+    let main_result = apply_delta(xml, main_only)?
+    let (main_out, main_changed) = main_result
+    assert main_changed.len() == 1u64
+    assert main_out == "<map>\n  <string name=\"x\">7</string>\n  <string name=\"x_front\">0</string>\n  <string name=\"x_2\">0</string>\n  <string name=\"x_1\">0</string>\n</map>"
+
+    let all_scope = make_delta("x", "0", "7", "test", Scope.All)
+    let all_result = apply_delta(xml, all_scope)?
+    let (all_out, all_changed) = all_result
+    assert all_changed.len() == 3u64
+    assert all_out.contains("<string name=\"x\">7</string>")
+    assert all_out.contains("<string name=\"x_front\">7</string>")
+    assert all_out.contains("<string name=\"x_2\">7</string>")
+    assert all_out.contains("<string name=\"x_1\">0</string>")
+}
+
+test "test_apply_delta_missing_old_value" {
+    let xml = "<map><string name=\"x\">0</string></map>"
+    let delta = make_delta("x", "99", "7", "test", Scope.All)
+    let missing = try {
+        let _ = apply_delta(xml, delta)?
+        false
+    } catch {
+        BuildError.MissingKey { key, old } => key == "x" && old == "99",
+        BuildError.InvalidProfile { .. } => false,
+        BuildError.InvalidArguments { .. } => false,
+    }
+    assert missing
+}
+
+test "test_apply_profile_normalizes_newlines_and_changes_all_deltas" {
+    let crlf_source = make_synthetic_source(deltas_for(Profile.Best), "\r\n")
+    assert crlf_source.contains("\r\n")
+    let result = apply_profile(crlf_source, Profile.Best)?
+    assert result.text.contains("\r") == false
+    assert result.changes.len() == 12u64
+    assert result.text.contains("<string name=\"pref_qjpg_key\">95</string>")
+    assert result.text.contains("<string name=\"lib_sharpgain_key_front\">1.0</string>")
+    assert result.text.contains("<string name=\"cw_rg_key_2\">0.4500</string>")
+    assert result.text.contains("<string name=\"lib_lumanoise_key\">1</string>")
+    assert result.text.contains("<string name=\"pref_frames_hdr_key\">2</string>")
+}
+
+test "test_normalize_newlines" {
+    assert normalize_newlines("a\r\nb\rc\nd") == "a\nb\nc\nd"
+    assert normalize_newlines("a\r\r\nb") == "a\n\nb"
+    assert normalize_newlines("plain\n") == "plain\n"
+}
+
+test "test_parse_profile_map_valid_and_sets" {
+    let extra = "<string name=\"a\">1</string><set name=\"pref_list_camera_key\"><string name=\"nested\">x</string></set>"
+    let xml = make_profile_map(extra, 98u64)
+    let parsed = parse_profile_map(xml)?
+    assert parsed.keys.len() == 100u64
+    assert parsed.string_keys.len() == 99u64
+    assert parsed.values.lookup("a") is .Some(value) && value == "1"
+    assert parsed.values.lookup("pref_list_camera_key") is .None
+}
+
+test "test_parse_profile_map_rejects_invalid_shapes" {
+    let good_body = make_filler(99u64)
+
+    let bad_root = try {
+        let _ = parse_profile_map("<notmap>${good_body}</notmap>")?
+        false
+    } catch {
+        BuildError.InvalidProfile { reason } => reason.contains("unexpected root element"),
+        _ => false,
+    }
+    assert bad_root
+
+    let unnamed = try {
+        let _ = parse_profile_map("<map><string>1</string>${good_body}</map>")?
+        false
+    } catch {
+        BuildError.InvalidProfile { reason } => reason.contains("element without name"),
+        _ => false,
+    }
+    assert unnamed
+
+    let duplicate = try {
+        let _ = parse_profile_map("<map><string name=\"a\">1</string><string name=\"a\">2</string>${make_filler(98u64)}</map>")?
+        false
+    } catch {
+        BuildError.InvalidProfile { reason } => reason.contains("duplicate key"),
+        _ => false,
+    }
+    assert duplicate
+
+    let truncated = try {
+        let _ = parse_profile_map("<map><string name=\"a\">1</string></map>")?
+        false
+    } catch {
+        BuildError.InvalidProfile { reason } => reason.contains("truncated"),
+        _ => false,
+    }
+    assert truncated
+}
+
+test "test_schema_parse_and_new_violations" {
+    let schema_text = "{\"a\":{\"type\":\"number\",\"min\":0,\"max\":10},\"b\":{\"type\":\"string\"},\"c\":{\"type\":\"number\",\"min\":1,\"max\":3}}"
+    let schema = parse_schema(schema_text)?
+    assert schema.len() == 3u64
+    let spec = schema.get("a")?
+    assert spec.is_number
+    assert spec.has_min && spec.has_max
+    assert spec.min_value == 0.0
+    assert spec.max_value == 10.0
+
+    let required = Vec.new<str>()
+    required.push("a")
+    required.push("b")
+    required.push("c")
+
+    let base_extra = "<string name=\"a\">5</string><string name=\"b\">hello</string><string name=\"c\">0</string>"
+    let source = parse_profile_map(make_profile_map(base_extra, 97u64))?
+
+    let fixed_extra = "<string name=\"a\">5</string><string name=\"b\">hello</string><string name=\"c\">2</string>"
+    let fixed = parse_profile_map(make_profile_map(fixed_extra, 97u64))?
+    let fixed_fresh = find_new_violations(schema, required, source, fixed)
+    assert fixed_fresh.len() == 0u64
+
+    let bad_range_extra = "<string name=\"a\">20</string><string name=\"b\">hello</string><string name=\"c\">0</string>"
+    let bad_range = parse_profile_map(make_profile_map(bad_range_extra, 97u64))?
+    let range_fresh = find_new_violations(schema, required, source, bad_range)
+    assert range_fresh.len() == 1u64
+    assert range_fresh[0u64].key == "a"
+    assert range_fresh[0u64].kind == "out_of_range"
+
+    let bad_type_extra = "<string name=\"a\">oops</string><string name=\"b\">hello</string><string name=\"c\">2</string>"
+    let bad_type = parse_profile_map(make_profile_map(bad_type_extra, 97u64))?
+    let type_fresh = find_new_violations(schema, required, source, bad_type)
+    assert type_fresh.len() == 1u64
+    assert type_fresh[0u64].key == "a"
+    assert type_fresh[0u64].kind == "wrong_type"
+
+    let unknown_extra = "<string name=\"a\">5</string><string name=\"b\">hello</string><string name=\"c\">2</string><string name=\"zzz\">1</string>"
+    let unknown = parse_profile_map(make_profile_map(unknown_extra, 96u64))?
+    let unknown_fresh = find_new_violations(schema, required, source, unknown)
+    assert unknown_fresh.len() == 1u64
+    assert unknown_fresh[0u64].key == "zzz"
+    assert unknown_fresh[0u64].kind == "unknown"
+
+    let missing_extra = "<string name=\"a\">5</string><string name=\"b\">hello</string>"
+    let missing_source = parse_profile_map(make_profile_map(base_extra, 98u64))?
+    let missing = parse_profile_map(make_profile_map(missing_extra, 98u64))?
+    let missing_fresh = find_new_violations(schema, required, missing_source, missing)
+    assert missing_fresh.len() == 1u64
+    assert missing_fresh[0u64].key == "c"
+    assert missing_fresh[0u64].kind == "missing"
+}
+
+test "test_parse_float_opt" {
+    assert parse_float_opt("1.5") is .Some(v) && v == 1.5
+    assert parse_float_opt("-8.484603E-8") is .Some(v) && v < 0.0
+    assert parse_float_opt("hello") is .None
+}
+
+test "test_keys_equal" {
+    let left = parse_profile_map(make_profile_map("<string name=\"a\">1</string>", 99u64))?
+    let same_keys = parse_profile_map(make_profile_map("<string name=\"a\">2</string>", 99u64))?
+    let extra = parse_profile_map(make_profile_map("<string name=\"a\">1</string><string name=\"b\">2</string>", 98u64))?
+    assert keys_equal(left, same_keys)
+    assert !keys_equal(left, extra)
+}

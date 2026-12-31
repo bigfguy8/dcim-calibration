@@ -1,0 +1,184 @@
+namespace gcam_lxx521
+
+@derive(Copy)
+pub struct SchemaSpec {
+    pub is_number: bool
+    pub has_min: bool
+    pub min_value: f64
+    pub has_max: bool
+    pub max_value: f64
+}
+
+pub struct Violation {
+    pub key: str
+    pub kind: str
+    pub message: str
+}
+
+pub fn parse_schema(json_text: str) -> Map<str, SchemaSpec> fails { std.json.Bad } {
+    let bytes = std.bytes.of_str(json_text)
+    let pull = std.json.Pull.new(bytes.view_of())
+    let _doc = pull.next_doc()?
+    let _root = pull.enter_object()?
+    let specs = Map.new<str, SchemaSpec>()
+    let done = false
+    while !done {
+        let key_opt = pull.next_field_key()?
+        if key_opt is .Some(key_bytes) {
+            let key = std.json.key_str(key_bytes)?
+            let _entry = pull.enter_object()?
+            let spec = SchemaSpec {
+                is_number: false,
+                has_min: false,
+                min_value: 0.0,
+                has_max: false,
+                max_value: 0.0,
+            }
+            let inner_done = false
+            while !inner_done {
+                let field_opt = pull.next_field_key()?
+                if field_opt is .Some(field_bytes) {
+                    let field = std.json.key_str(field_bytes)?
+                    if field == "type" {
+                        let value = pull.read_str()?
+                        spec.is_number = value == "number"
+                    } else if field == "min" {
+                        spec.min_value = pull.read_f64()?
+                        spec.has_min = true
+                    } else if field == "max" {
+                        spec.max_value = pull.read_f64()?
+                        spec.has_max = true
+                    } else {
+                        pull.skip_value()?
+                    }
+                } else {
+                    inner_done = true
+                }
+            }
+            specs.insert(key, spec)
+        } else {
+            done = true
+        }
+    }
+    specs
+}
+
+pub fn parse_float_opt(text: str) -> Option<f64> {
+    let outcome = try {
+        Option.Some(std.num.parse_f64(text)?)
+    } catch {
+        _ => Option.None,
+    }
+    outcome
+}
+
+fn push_violation(
+    mut items: Vec<Violation>,
+    key: str,
+    kind: str,
+    message: str,
+) {
+    items.push(Violation {
+        key: key.clone(),
+        kind: kind.clone(),
+        message: message.clone(),
+    })
+}
+
+pub fn evaluate_profile(
+    schema: Map<str, SchemaSpec>,
+    required_keys: Vec<str>,
+    profile: ProfileMap,
+) -> Vec<Violation> {
+    let violations = Vec.new<Violation>()
+
+    for name in profile.string_keys {
+        if !schema.contains(name) {
+            push_violation(
+                mut violations,
+                name,
+                "unknown",
+                "unknown key: ${name}",
+            )
+        }
+    }
+
+    for required in required_keys {
+        if !profile.values.contains(required) {
+            push_violation(
+                mut violations,
+                required,
+                "missing",
+                "missing required key: ${required}",
+            )
+        }
+    }
+
+    for name in profile.string_keys {
+        let spec_opt = schema.lookup(name)
+        if spec_opt is .Some(spec) {
+            if spec.is_number {
+                let value_opt = profile.values.lookup(name)
+                let value = match value_opt {
+                    .Some(item) => item,
+                    .None => "",
+                }
+                let number_opt = parse_float_opt(value)
+                if number_opt is .Some(number) {
+                    if spec.has_min && number < spec.min_value {
+                        push_violation(
+                            mut violations,
+                            name,
+                            "out_of_range",
+                            "out of range ${name}: ${number} < ${spec.min_value}",
+                        )
+                    }
+                    if spec.has_max && number > spec.max_value {
+                        push_violation(
+                            mut violations,
+                            name,
+                            "out_of_range",
+                            "out of range ${name}: ${number} > ${spec.max_value}",
+                        )
+                    }
+                } else {
+                    push_violation(
+                        mut violations,
+                        name,
+                        "wrong_type",
+                        "wrong type for ${name}: expected number, got '${value}'",
+                    )
+                }
+            }
+        }
+    }
+
+    violations
+}
+
+fn violation_signature(item: Violation) -> str {
+    "${item.kind}|${item.key}"
+}
+
+pub fn find_new_violations(
+    schema: Map<str, SchemaSpec>,
+    required_keys: Vec<str>,
+    source: ProfileMap,
+    output: ProfileMap,
+) -> Vec<Violation> {
+    let source_violations = evaluate_profile(schema, required_keys, source)
+    let baseline = Set.new<str>()
+    for item in move source_violations {
+        baseline.insert(violation_signature(item))
+    }
+
+    let output_violations = evaluate_profile(schema, required_keys, output)
+    let fresh = Vec.new<Violation>()
+    for item in move output_violations {
+        let signature = violation_signature(item)
+        if !baseline.contains(signature) {
+            fresh.push(item)
+        }
+    }
+    fresh
+}
