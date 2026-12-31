@@ -16,6 +16,7 @@ Automated optical calibration, testing, and configuration management for the **L
 * **Optional Profiles:**
   * `LXX521_BEST.xml` (All-round daylight profile)
   * `LXX521_NIGHT.xml` (Handheld night profile)
+* **Native Profile Builder:** `gcam_lxx521/` (Blood package, compiler 0.0.28+)
 
 ---
 
@@ -25,6 +26,7 @@ Automated optical calibration, testing, and configuration management for the **L
 2. **`pull.sh`** — Synchronizes captured RAW (`.dng`) and JPEG (`.jpg`) assets from device storage to the local workspace with SHA-256 integrity verification.
 3. **`analyze.py`** — Computes slanted-edge MTF50 sharpness metrics, per-channel MAD-based noise distributions ($\sigma$), exposure statistics, and optional gray-patch CIEDE2000 neutrality using NumPy (with OpenCV when available).
 4. **`report.py`** — Aggregates metrics by profile, camera, and ISO to generate structured Markdown + JSON audit reports against the quality gates.
+5. **`gcam_lxx521/`** — Native Blood profile builder that generates the `BEST`, `AI`, and `NIGHT` XML profiles from `LXX521_TEX.xml` with structural validation and schema-gate checks.
 
 ---
 
@@ -118,8 +120,8 @@ part of the active deploy pair and is checked by:
 python3 scripts/make_best_profile.py --check
 ```
 
-All three profiles can also be generated and checked by the native Blood
-builder in `gcam_lxx521/`:
+The `BEST`, `AI`, and `NIGHT` profiles can also be generated and checked by
+the native Blood builder in `gcam_lxx521/`:
 
 ```bash
 cd gcam_lxx521
@@ -132,15 +134,24 @@ cd ..
 ./build/gcam_lxx521 --profile best --check
 ./build/gcam_lxx521 --profile ai --check
 ./build/gcam_lxx521 --profile night --check
+./build/gcam_lxx521 --help
 ```
 
-The builder accepts `--source`, `--output`, `--schema`, and `--profile
-best|ai|night`. It matches the canonical `BEST`/`AI` bytes and the `NIGHT`
-content with newline normalization, preserves CRLF when overwriting an existing
-CRLF target, and enforces structural validation plus the new-schema-violations
-gate relative to the source baseline. See `gcam_lxx521/README.md` for details,
-including the documented `NIGHT` `lib_lumanoise_key` variant-slot exception.
-To run its tests: `cd gcam_lxx521 && blood test`.
+The builder accepts `--source PATH`, `--output PATH`, `--schema PATH`, and
+`--profile best|ai|night` (both `--opt VALUE` and `--opt=VALUE` forms are
+supported). `--check` validates the profile and compares the generated text to
+the target without writing. The XML writer preserves CRLF when overwriting an
+existing CRLF target, writes LF for new targets, and matches canonical `BEST`
+and `AI` bytes exactly; a fresh `NIGHT` output matches the canonical CRLF file
+after newline normalization. Validation covers `<map>` structure, duplicate or
+unnamed keys, minimum child count, unchanged key sets, and new schema
+violations relative to the source baseline. One documented exception preserves
+canonical `NIGHT` parity for `out_of_range` violations on `lib_lumanoise_key*`
+variant slots; all other new violations are rejected. The builder does not
+write `.status.md` files.
+
+See `gcam_lxx521/README.md` for detailed usage, exit codes, and the profile
+delta summary.
 
 ### Tests
 
@@ -148,8 +159,16 @@ To run its tests: `cd gcam_lxx521 && blood test`.
 python3 -m unittest discover -s scripts/tests -v
 ```
 
-The suite validates MTF50 against an analytic Gaussian PSF, noise-sigma
+The Python suite validates MTF50 against an analytic Gaussian PSF, noise-sigma
 recovery, exposure statistics, report grouping, and profile reproducibility.
+
+The native Blood builder has its own type check and unit tests:
+
+```bash
+cd gcam_lxx521
+blood check
+blood test
+```
 
 ---
 
