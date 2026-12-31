@@ -6,7 +6,7 @@
       "kind": "lmc84",
       "role": "canonical",
       "added_at": "2026-11-11T17:58:20.013812+00:00",
-      "manifest_sha256": "3bc40bc68d8260e22c90f7afdbaf4f9f806eaba955b405f0d24989ea94132a7a",
+      "manifest_sha256": "f06de11f0aadbf4589edaf78fbd699150db2586f2540cd032e0bc9ea3d4cc754",
       "notes": "TEX baseline, do not mutate"
     },
     {

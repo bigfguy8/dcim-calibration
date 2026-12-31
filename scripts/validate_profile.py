@@ -3,6 +3,8 @@
 
 Public API:
     validate_profile(path) -> {"pass": bool, "errors": [...], "warnings": [...]}
+    validate_profile_text(text) -> same shape as validate_profile
+    find_new_violations(source_text, output_text) -> list of violation dicts
     validate_source(name_or_path, registry=None, kind_override=None) -> {
         "pass": bool, "errors": [...], "warnings": [...], "unknown_keys": [...]}
 
@@ -48,6 +50,18 @@ def _load_tex_keys():
     return {el.get("name") for el in root.findall("string") if el.get("name")}
 
 
+def _parse_profile_text(text):
+    root = ET.fromstring(text)
+    if root.tag != "map":
+        raise ValueError(f"root is <{root.tag}>, expected <map>")
+    kv = {}
+    for el in root.findall("string"):
+        name = el.get("name")
+        if name:
+            kv[name] = el.text
+    return kv
+
+
 def parse_profile(path):
     """Parse a profile XML into {key: value}. Raises on malformed XML."""
     root = ET.parse(path).getroot()
@@ -69,29 +83,38 @@ def _is_number(value):
         return False
 
 
-def _check(path, keys, schema, tex_keys, unknown_is_error=True):
-    """Core check. Returns (errors, warnings, unknown_keys)."""
+def _evaluate_profile(kv, keys, schema, tex_keys, unknown_is_error=True):
+    """Evaluate a parsed profile.
+
+    Returns (errors, warnings, unknown_keys, violations). Each violation is a
+    dict ``{"key", "kind", "message"}`` where ``kind`` is one of ``unknown``,
+    ``missing``, ``wrong_type`` or ``out_of_range``.
+    """
     errors = []
     warnings = []
     unknown_keys = []
-    try:
-        kv = parse_profile(path)
-    except Exception as exc:
-        return [f"parse error: {exc}"], [], []
+    violations = []
+
+    def add(kind, key, message, is_error=True):
+        if is_error:
+            errors.append(message)
+        else:
+            warnings.append(message)
+        violations.append({"key": key, "kind": kind, "message": message})
 
     # Unknown keys
     for name in kv:
         if name not in keys:
             unknown_keys.append(name)
             if unknown_is_error:
-                errors.append(f"unknown key: {name}")
+                add("unknown", name, f"unknown key: {name}")
             else:
-                warnings.append(f"unknown key (candidate): {name}")
+                add("unknown", name, f"unknown key (candidate): {name}", False)
 
     # Missing required keys (required == present in TEX baseline)
     for name in sorted(tex_keys):
         if name not in kv:
-            errors.append(f"missing required key: {name}")
+            add("missing", name, f"missing required key: {name}")
 
     # Type / range checks
     for name, value in kv.items():
@@ -100,16 +123,42 @@ def _check(path, keys, schema, tex_keys, unknown_is_error=True):
             continue
         if spec.get("type") == "number":
             if not _is_number(value):
-                errors.append(f"wrong type for {name}: expected number, got {value!r}")
+                add(
+                    "wrong_type",
+                    name,
+                    f"wrong type for {name}: expected number, got {value!r}",
+                )
                 continue
             num = float(value)
             mn = spec.get("min")
             mx = spec.get("max")
             if mn is not None and num < mn:
-                errors.append(f"out of range {name}: {num} < {mn}")
+                add("out_of_range", name, f"out of range {name}: {num} < {mn}")
             if mx is not None and num > mx:
-                errors.append(f"out of range {name}: {num} > {mx}")
+                add("out_of_range", name, f"out of range {name}: {num} > {mx}")
 
+    return errors, warnings, unknown_keys, violations
+
+
+def _evaluate_text(text, keys, schema, tex_keys, unknown_is_error=True):
+    try:
+        kv = _parse_profile_text(text)
+    except Exception as exc:
+        message = f"parse error: {exc}"
+        violation = {"key": None, "kind": "parse_error", "message": message}
+        return [message], [], [], [violation]
+    return _evaluate_profile(kv, keys, schema, tex_keys, unknown_is_error=unknown_is_error)
+
+
+def _check(path, keys, schema, tex_keys, unknown_is_error=True):
+    """Core check. Returns (errors, warnings, unknown_keys)."""
+    try:
+        kv = parse_profile(path)
+    except Exception as exc:
+        return [f"parse error: {exc}"], [], []
+    errors, warnings, unknown_keys, _violations = _evaluate_profile(
+        kv, keys, schema, tex_keys, unknown_is_error=unknown_is_error
+    )
     return errors, warnings, unknown_keys
 
 
@@ -120,6 +169,41 @@ def validate_profile(path):
     tex_keys = _load_tex_keys()
     errors, warnings, _unknown = _check(path, keys, schema, tex_keys, unknown_is_error=True)
     return {"pass": len(errors) == 0, "errors": errors, "warnings": warnings}
+
+
+def validate_profile_text(text):
+    """Validate profile XML text against the canonical schema (strict)."""
+    keys = _load_keys()
+    schema = _load_schema()
+    tex_keys = _load_tex_keys()
+    errors, warnings, _unknown, _violations = _evaluate_text(
+        text, keys, schema, tex_keys, unknown_is_error=True
+    )
+    return {"pass": len(errors) == 0, "errors": errors, "warnings": warnings}
+
+
+def find_new_violations(source_text, output_text):
+    """Return output violations not already present in source.
+
+    Violations are compared by ``(kind, key)`` signature so pre-existing
+    baseline problems in the source/TEX profile do not gate new output, while
+    a newly invalid key, wrong type, missing key or unknown key does.
+    """
+    keys = _load_keys()
+    schema = _load_schema()
+    tex_keys = _load_tex_keys()
+    _src_errors, _src_warnings, _src_unknown, source_violations = _evaluate_text(
+        source_text, keys, schema, tex_keys, unknown_is_error=True
+    )
+    _out_errors, _out_warnings, _out_unknown, output_violations = _evaluate_text(
+        output_text, keys, schema, tex_keys, unknown_is_error=True
+    )
+    baseline = {(item["kind"], item["key"]) for item in source_violations}
+    return [
+        item
+        for item in output_violations
+        if (item["kind"], item["key"]) not in baseline
+    ]
 
 
 def _append_unknown_keys(unknown_keys):

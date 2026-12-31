@@ -23,6 +23,14 @@ def _write_map(path, pairs):
         handle.write("</map>\n")
 
 
+def _map_text(pairs):
+    lines = ["<map>"]
+    for key, value in pairs:
+        lines.append(f'  <string name="{key}">{value}</string>')
+    lines.append("</map>")
+    return "\n".join(lines) + "\n"
+
+
 class ValidateProfileTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="lxc_validate_")
@@ -106,6 +114,51 @@ class ValidateProfileTests(unittest.TestCase):
         with open(self.unknown_path, encoding="utf-8") as handle:
             lines = [line.strip() for line in handle if line.strip()]
         self.assertEqual(lines, ["zzz"])  # sorted, deduped
+
+    def test_validate_profile_text_matches_file_validation(self):
+        valid = _map_text([("a", "1"), ("b", "two"), ("c", "5")])
+        result = vp.validate_profile_text(valid)
+        self.assertEqual(result, {"pass": True, "errors": [], "warnings": []})
+
+        invalid = _map_text([("a", "99"), ("b", "two"), ("c", "5")])
+        bad = vp.validate_profile_text(invalid)
+        self.assertFalse(bad["pass"])
+        self.assertTrue(any("out of range a" in e for e in bad["errors"]))
+
+    def test_find_new_violations_existing_range_side_change_is_not_new(self):
+        source = _map_text([("a", "99"), ("b", "two"), ("c", "5")])  # > max
+        output = _map_text([("a", "-5"), ("b", "two"), ("c", "5")])  # < min
+        self.assertEqual(vp.find_new_violations(source, output), [])
+
+    def test_find_new_violations_fixed_baseline_is_not_new(self):
+        source = _map_text([("a", "99"), ("b", "two"), ("c", "5")])
+        output = _map_text([("a", "5"), ("b", "two"), ("c", "5")])
+        self.assertEqual(vp.find_new_violations(source, output), [])
+
+    def test_find_new_violations_reports_newly_invalid_key(self):
+        source = _map_text([("a", "1"), ("b", "two"), ("c", "5")])
+        output = _map_text([("a", "99"), ("b", "two"), ("c", "5")])
+        new = vp.find_new_violations(source, output)
+        self.assertEqual(len(new), 1)
+        self.assertEqual(new[0]["kind"], "out_of_range")
+        self.assertEqual(new[0]["key"], "a")
+        self.assertIn("out of range a", new[0]["message"])
+
+    def test_find_new_violations_compares_kind_not_only_key(self):
+        source = _map_text([("a", "99"), ("b", "two"), ("c", "5")])
+        output = _map_text([("a", "bad"), ("b", "two"), ("c", "5")])
+        new = vp.find_new_violations(source, output)
+        self.assertEqual(
+            [(item["kind"], item["key"]) for item in new],
+            [("wrong_type", "a")],
+        )
+
+    def test_find_new_violations_reports_unknown_and_missing(self):
+        source = _map_text([("a", "1"), ("b", "two"), ("c", "5")])
+        output = _map_text([("a", "1"), ("b", "two"), ("zzz", "9")])
+        new = vp.find_new_violations(source, output)
+        signatures = {(item["kind"], item["key"]) for item in new}
+        self.assertEqual(signatures, {("unknown", "zzz"), ("missing", "c")})
 
 
 if __name__ == "__main__":

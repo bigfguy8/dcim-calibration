@@ -18,18 +18,19 @@ The delta set composes repository evidence; verify quality gates with
 | `lib_denoise_key` | 0 | 1 | 6 | enable luminance/chroma denoise (AI + legacy + IMX682 report) |
 | `lib_denoisesmoothing_key` | 0 | 1 | 6 | smooth denoise transitions (AI + legacy best-tuned) |
 | `lib_lumadenoise_key` | 0 | 1 | 6 | enable luma denoise at high ISO (AI + legacy + IMX682 report) |
-| `lib_lumanoise_key` | 0 | 1 | 6 | raise luma-noise threshold to schema floor 1.0 (legacy best-tuned + DSLR/AllInOne candidates) |
-| `pref_noise_model_key` | 0 | 1 | 6 | enable the noise-model path (legacy best-tuned) |
-| `lib_preservinghigh_key` | 0 | 1 | 6 | preserve high-frequency detail at full resolution (legacy best-tuned + candidates; schema floor 1.0) |
+| `lib_lumanoise_key` | 0 | 1 | 1 | main key: raise luma-noise threshold to schema floor 1.0 (legacy best-tuned + DSLR/AllInOne candidates; variant slots schema-locked at 0) |
+| `pref_noise_model_key` | 0 | 1 | 1 | main key: enable the noise-model path (legacy best-tuned; variant slots schema-locked at 0) |
+| `lib_preservinghigh_key` | 0 | 1 | 1 | main key: preserve high-frequency detail at full resolution (legacy best-tuned + candidates; schema floor 1.0; variant slots schema-locked at 0) |
 | `lib_sharpgain_key` | 0 | 1.0 | 5 | variant slots: balanced sharpening gain; main key kept at TEX 2 |
 | `lib_sharpmini_key` | 0 | 0.5 | 5 | variant slots: light micro-sharpening; main key kept at TEX 2 |
 | `lib_sharpnessb_key` | 0 | 1.1 | 5 | variant slots: balanced edge definition; main key kept at TEX 2 |
-| `cw_rg_key` | 0.5925 | 0.4500 | 5 | reduce warm cast on 0.5925 slots per IMX682 report; main 0.4 kept |
+| `cw_rg_key` | 0.5925 | 0.4500 | 4 | reduce warm cast on numbered 0.5925 slots per IMX682 report; main and front slots kept |
 
 ## Family detail
 
 - Sharpness main keys stay at TEX `2`/`2`/`2`; variant slots (`_2`-`_5`, `_front`) move to `1.0` / `0.5` / `1.1`.
-- `cw_rg_key` main stays at TEX `0.4`; the `0.5925` slots (`_2`-`_5`, `_front`) move to `0.4500` per the IMX682 report (warm cast is sensor-level; R-G < 4.0 may not be reachable).
+- `cw_rg_key` main stays at TEX `0.4` and `cw_rg_key_front` stays at TEX `0.5925` (no front-camera data); the numbered `0.5925` slots (`_2`-`_5`) move to `0.4500` per the IMX682 report (warm cast is sensor-level; R-G < 4.0 may not be reachable).
+- `lib_lumanoise_key`, `pref_noise_model_key`, and `lib_preservinghigh_key` change their main keys only; numbered/front slots stay at TEX `0` because the schema locks those variants to `0`.
 - `pref_preservinghigh_key` is absent from TEX and is not added.
 
 ## Evidence
